@@ -1,2 +1,7 @@
 pyyaml>=6.0
 requests>=2.31
+
+# The daily workflow runs the test suite before it collects anything, so that a
+# broken eligibility rule can never publish wrong labels. That makes pytest a
+# requirement of the run, not just of development.
+pytest>=8.0
