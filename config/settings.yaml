@@ -1,0 +1,70 @@
+# Public, committed settings. No personal data.
+
+# Bump these each season; the GitHub feed repos follow the same naming.
+target_year: 2027
+feeds:
+  - name: SimplifyJobs
+    url: https://raw.githubusercontent.com/SimplifyJobs/Summer{year}-Internships/dev/.github/scripts/listings.json
+    enabled: true
+  - name: vanshb03
+    url: https://raw.githubusercontent.com/vanshb03/Summer{year}-Internships/dev/.github/scripts/listings.json
+    enabled: false
+    # Measured 2026-12-22: every link in this feed is a go.vansh.nyc shortener
+    # that resolves to a generic careers page, never a specific posting. So none
+    # of its ~1,990 roles can be eligibility-labelled; they all sit in
+    # "Check first". Set enabled: false to drop them.
+
+# Terms we accept. Anything else is dropped as out of cycle.
+accepted_terms:
+  - Spring 2027
+  - Summer 2027
+  - Fall 2027
+  - Winter 2027
+  - Spring 2028
+  - Summer 2028
+
+http:
+  user_agent: "OpportunityRadar/1.0 (student job aggregator; +https://github.com)"
+  timeout: 25
+  rate_limit_seconds: 0.4
+  cache_hours: 20
+  fail_cache_hours: 12
+  max_retries: 2
+
+# Optional and off unless the matching env var is set.
+optional_sources:
+  adzuna: false      # needs ADZUNA_APP_ID + ADZUNA_APP_KEY
+  usajobs: false     # needs USAJOBS_EMAIL + USAJOBS_API_KEY
+  llm_summaries: false  # needs ANTHROPIC_API_KEY
+llm:
+  daily_usd_cap: 0.50
+  model: claude-haiku-5-5
+
+# Robotics and hardware investors whose portfolio pages are public.
+#
+# Measured 2026-12-22: all four render their portfolio with JavaScript, so a
+# plain HTTP read sees no company list at all -- the four together returned one
+# entry, and that was a podcast, not a portfolio company. They are off rather
+# than padding the directory with noise. The YC source already supplies the
+# directory. Set enabled: true if a site switches to server-rendered HTML.
+investor_portfolios:
+  - name: Eclipse Ventures
+    url: https://eclipse.vc/companies/
+    enabled: false
+  - name: Root Ventures
+    url: https://root.vc/portfolio
+    enabled: false
+  - name: Construct Capital
+    url: https://www.construct.capital/portfolio
+    enabled: false
+  - name: Lux Capital
+    url: https://www.luxcapital.com/companies
+    enabled: false
+
+# SEC Form ADV bulk data for small investment advisers. The SEC requires a real
+# contact address in the User-Agent of every automated request; this module stays
+# off until SEC_CONTACT_EMAIL is set, so it is never sent a fake one.
+sec:
+  enabled: true
+  max_employees: 50
+  min_aum_musd: 25

@@ -1,0 +1,42 @@
+# Example profile. Copy to config/profile.yaml and replace these values with
+# your own: config/profile.yaml is gitignored and is never published.
+#
+# Everything here is a placeholder. The daily GitHub Actions run does not read
+# this file at all -- it reads your real profile from the PROFILE_YAML secret.
+
+# --- Eligibility ---------------------------------------------------------
+# The only two fields that drive the eligibility engine.
+graduation_month: 5
+graduation_year: 2029
+# First autumn you enrolled. Class standing for each role's term is counted
+# from this, so a Summer 2027 role asks whether you are a rising sophomore.
+enrollment_fall_year: 2025
+degree_level: undergraduate
+
+# --- Fit scoring ---------------------------------------------------------
+# Subjects you want to work on, weighted. Weights are relative to each other;
+# the final score is normalised to 0-100. Replace these with your own.
+interests:
+  "example subject": 10
+  "another subject": 8
+  "a third subject": 6
+
+# Things you can already do. A match in the posting adds to the score.
+skills:
+  - python
+  - sql
+  - "a tool you know"
+
+# Words from your own past projects, so related postings rank higher.
+experience_keywords:
+  - "a project of yours"
+  - "another project"
+
+# --- Location ------------------------------------------------------------
+# Places you would like to be, and how much each is worth. A city near you
+# usually belongs at the top.
+location_boosts:
+  "Your city": 14
+  "Your state": 8
+  "A city you would move to": 10
+remote_boost: 6

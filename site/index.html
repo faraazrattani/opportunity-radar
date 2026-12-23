@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opportunity Radar</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>Opportunity Radar</h1>
+  <p id="updated" class="updated">Loading…</p>
+</header>
+
+<div id="alerts" class="alerts" role="status"></div>
+
+<nav class="tabs" id="tabs" role="tablist">
+  <button class="tab" role="tab" data-tab="software" aria-selected="true">Software / CS</button>
+  <button class="tab" role="tab" data-tab="robotics" aria-selected="false">Robotics &amp; mechatronics</button>
+  <button class="tab" role="tab" data-tab="funds" aria-selected="false">Hedge funds</button>
+  <button class="tab" role="tab" data-tab="startups" aria-selected="false">Robotics startups</button>
+</nav>
+
+<section class="controls" aria-label="Filter and sort">
+  <input type="search" id="q" placeholder="Search title, company, location…" autocomplete="off">
+  <select id="sort" aria-label="Sort by">
+    <option value="fit">Sort: best fit</option>
+    <option value="new">Sort: new today</option>
+    <option value="deadline">Sort: deadline</option>
+  </select>
+  <select id="term" aria-label="Term"><option value="">Any term</option></select>
+  <select id="place" aria-label="Location">
+    <option value="">Anywhere</option>
+    <option value="remote">Remote only</option>
+    <option value="cville">Charlottesville</option>
+    <option value="nova">Virginia / DC area</option>
+    <option value="nyc">New York</option>
+  </select>
+  <select id="elig" aria-label="Eligibility">
+    <option value="">Freshman + open to you</option>
+    <option value="freshman_program">Freshman programs only</option>
+    <option value="open">Open to you only</option>
+  </select>
+  <select id="view" aria-label="List">
+    <option value="all">All roles</option>
+    <option value="saved">Saved</option>
+    <option value="applied">Applied</option>
+    <option value="pasted">Roles I pasted</option>
+    <option value="hidden">Hidden</option>
+  </select>
+  <button type="button" id="clear" class="ghost">Clear</button>
+</section>
+
+<main>
+  <p id="count" class="count"></p>
+  <section id="list" class="list" aria-label="Roles"></section>
+
+  <!-- Directory sections. Shown only on the funds and startups tabs. -->
+  <section id="dirwrap" class="dirwrap" hidden>
+    <h2 id="dirtitle"></h2>
+    <p id="dirnote" class="note"></p>
+    <section id="dirlist" class="list"></section>
+    <button type="button" id="moreDir" class="ghost wide">Show more</button>
+  </section>
+
+  <details id="checkwrap" class="checkwrap">
+    <summary><span id="checkcount"></span> &mdash; nothing rules you out, but the posting never states a class year</summary>
+    <section id="checklist" class="list"></section>
+    <button type="button" id="moreCheck" class="ghost wide">Show more</button>
+  </details>
+</main>
+
+<aside class="panels">
+  <details class="panel">
+    <summary>Search elsewhere</summary>
+    <p class="note">Opportunity Radar does not read LinkedIn, Indeed or Handshake. These open their own search, pre-filled. Anything you find there, paste below.</p>
+    <div id="elsewhere" class="elsewhere"></div>
+  </details>
+
+  <details class="panel">
+    <summary>Paste a role</summary>
+    <p class="note">Saved in this browser only, never published.</p>
+    <form id="pasteForm" class="pasteform">
+      <input name="title" placeholder="Title" required>
+      <input name="company" placeholder="Company" required>
+      <input name="url" type="url" placeholder="https://link to the posting">
+      <input name="deadline" type="date" aria-label="Deadline (optional)">
+      <textarea name="notes" placeholder="Notes" rows="2"></textarea>
+      <button type="submit">Add role</button>
+    </form>
+  </details>
+
+  <details class="panel">
+    <summary>My data</summary>
+    <p class="note">Saved, applied, hidden and pasted roles live in this browser. Nothing is uploaded.</p>
+    <div class="row">
+      <button type="button" id="export">Export</button>
+      <label class="filebtn">Import<input type="file" id="import" accept="application/json" hidden></label>
+    </div>
+  </details>
+</aside>
+
+<footer class="foot">
+  <p>Eligibility labels come from the words of each posting. <strong>Check first</strong> never means eligible. Always read the posting before you apply.</p>
+</footer>
+
+<template id="dirTpl">
+  <article class="card dircard">
+    <div class="cardhead">
+      <div>
+        <h3 class="title"></h3>
+        <p class="company"></p>
+      </div>
+      <span class="route"></span>
+    </div>
+    <p class="meta"></p>
+    <p class="summary"></p>
+    <p class="why"></p>
+    <p class="routewhy"></p>
+    <div class="actions">
+      <a class="apply" target="_blank" rel="noopener noreferrer nofollow">Open</a>
+      <button type="button" class="act starter">Copy email starter</button>
+      <button type="button" class="act save">Save</button>
+      <button type="button" class="act hide">Hide</button>
+    </div>
+    <p class="seen"></p>
+  </article>
+</template>
+
+<template id="cardTpl">
+  <article class="card">
+    <div class="cardhead">
+      <div>
+        <h3 class="title"></h3>
+        <p class="company"></p>
+      </div>
+      <span class="elig"></span>
+    </div>
+    <p class="meta"></p>
+    <p class="badges"></p>
+    <p class="evidence"></p>
+    <p class="summary"></p>
+    <p class="apply-when"></p>
+    <details class="fitwrap"><summary class="fit"></summary><ul class="fitreasons"></ul></details>
+    <div class="actions">
+      <a class="apply" target="_blank" rel="noopener noreferrer nofollow">Apply</a>
+      <button type="button" class="act save">Save</button>
+      <button type="button" class="act applied">Applied</button>
+      <button type="button" class="act hide">Hide</button>
+    </div>
+    <p class="seen"></p>
+  </article>
+</template>
+
+<script src="js/app.js"></script>
+</body>
+</html>

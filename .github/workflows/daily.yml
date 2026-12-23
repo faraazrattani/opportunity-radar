@@ -1,0 +1,89 @@
+name: Daily refresh
+
+# 11:00 UTC is 6 AM Eastern in winter and 7 AM in summer: GitHub cron has no
+# time zones, so one of the two is unavoidable without two schedules. Run it by
+# hand any time from the Actions tab with "Run workflow".
+on:
+  schedule:
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+# The run commits refreshed data and publishes the site. Nothing else.
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# Never let two runs collide: a second run while the first is committing would
+# conflict on data/.
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # deploy-pages requires this environment; without it the deploy step fails.
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run the tests
+        # If the eligibility rules are broken, do not publish wrong labels.
+        run: python -m pytest tests/ -q
+
+      - name: Collect
+        env:
+          # The profile is personal and is not in this repository. Without the
+          # secret the run falls back to config/profile.example.yaml.
+          PROFILE_YAML: ${{ secrets.PROFILE_YAML }}
+          # The SEC asks automated clients to identify themselves. Without this
+          # the SEC module makes no request and reports itself as off.
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+        run: |
+          python -c "
+          from radar.pipeline import run
+          status = run()
+          counts = status['counts']
+          print(' | '.join(f'{k} {v}' for k, v in counts.items()))
+          failed = status['failed_sources']
+          print('failed sources:', failed or 'none')
+          # A failed source is reported, not fatal: its previous data is kept
+          # and the site shows a warning. Only an empty result is a real
+          # failure, because that would replace good data with nothing.
+          if counts['shown'] == 0:
+              raise SystemExit('no roles collected -- refusing to publish an empty site')
+          "
+
+      - name: Copy data next to the site
+        run: python tools/build_site.py
+
+      - name: Commit the new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No data changed today."
+          else
+            git commit -m "Daily refresh: $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,174 @@
+/* Opportunity Radar -- the list is the page. No hero, no marketing. */
+:root {
+  --bg: #fbfbfa;
+  --card: #ffffff;
+  --ink: #1d1c1a;
+  --mute: #6b6962;
+  --line: #e4e2dc;
+  --accent: #2f6f4f;
+  --accent-ink: #ffffff;
+  --new: #8a5a00;
+  --warn-bg: #fdf3e7;
+  --warn-line: #e3b778;
+  --fresh-bg: #eaf3ee;
+  --fresh-ink: #1f5438;
+  --open-bg: #eef1f8;
+  --open-ink: #2b3f73;
+  --check-bg: #f4f2ee;
+  --check-ink: #5d5848;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1a1917; --card: #232220; --ink: #ecebe7; --mute: #a3a098;
+    --line: #35332f; --accent: #5fa37c; --accent-ink: #10201a;
+    --new: #e0a94b; --warn-bg: #3a2f1d; --warn-line: #7a5f32;
+    --fresh-bg: #23362b; --fresh-ink: #a8d8bd;
+    --open-bg: #242b3d; --open-ink: #b6c4ea;
+    --check-bg: #2c2a26; --check-ink: #bdb8a9;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; padding: 0 1rem 3rem;
+  background: var(--bg); color: var(--ink);
+  font: 16px/1.5 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+  max-width: 62rem; margin-inline: auto;
+}
+h1 { font-size: 1.05rem; margin: 0; letter-spacing: .01em; }
+h2, h3 { margin: 0; }
+
+.topbar {
+  display: flex; flex-wrap: wrap; gap: .25rem 1rem;
+  align-items: baseline; padding: .9rem 0 .6rem;
+}
+.updated { margin: 0; color: var(--mute); font-size: .82rem; }
+
+.alerts:not(:empty) { margin-bottom: .75rem; }
+.alert {
+  background: var(--warn-bg); border: 1px solid var(--warn-line);
+  border-radius: var(--radius); padding: .6rem .8rem;
+  font-size: .86rem; margin-bottom: .4rem;
+}
+
+.tabs {
+  display: flex; gap: .4rem; overflow-x: auto;
+  border-bottom: 1px solid var(--line); padding-bottom: 0;
+}
+.tab {
+  background: none; border: 0; border-bottom: 2px solid transparent;
+  color: var(--mute); font: inherit; font-weight: 600; font-size: .92rem;
+  padding: .5rem .55rem; cursor: pointer; white-space: nowrap;
+}
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+
+.controls {
+  display: flex; flex-wrap: wrap; gap: .4rem; padding: .7rem 0;
+}
+.controls input[type="search"] { flex: 1 1 14rem; min-width: 0; }
+input, select, textarea, button, .filebtn {
+  font: inherit; font-size: .88rem; color: var(--ink);
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 8px; padding: .4rem .55rem;
+}
+button, .filebtn { cursor: pointer; }
+button.ghost { background: none; color: var(--mute); }
+button.wide { width: 100%; margin-top: .5rem; }
+
+.count { color: var(--mute); font-size: .82rem; margin: 0 0 .6rem; }
+.list { display: grid; gap: .6rem; }
+
+.card {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: .8rem .9rem;
+}
+.card.is-freshman { border-left: 3px solid var(--accent); }
+.cardhead { display: flex; gap: .7rem; align-items: flex-start; justify-content: space-between; }
+.title { font-size: 1rem; line-height: 1.3; }
+.title .new {
+  font-size: .68rem; font-weight: 700; color: var(--new);
+  text-transform: uppercase; letter-spacing: .05em; margin-left: .4rem;
+}
+.company { margin: .15rem 0 0; color: var(--mute); font-size: .86rem; }
+.meta { margin: .45rem 0 0; font-size: .84rem; color: var(--mute); }
+
+.elig {
+  flex: 0 0 auto; font-size: .74rem; font-weight: 700; padding: .2rem .5rem;
+  border-radius: 999px; white-space: nowrap;
+}
+.elig.freshman_program { background: var(--fresh-bg); color: var(--fresh-ink); }
+.elig.open { background: var(--open-bg); color: var(--open-ink); }
+.elig.check_first { background: var(--check-bg); color: var(--check-ink); }
+
+.badges { margin: .4rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem; }
+.badge {
+  font-size: .72rem; border: 1px solid var(--warn-line); background: var(--warn-bg);
+  color: var(--ink); border-radius: 6px; padding: .1rem .4rem;
+}
+.evidence {
+  margin: .45rem 0 0; font-size: .84rem; color: var(--ink);
+  border-left: 2px solid var(--line); padding-left: .6rem; font-style: italic;
+}
+.evidence .why { display: block; font-style: normal; color: var(--mute); font-size: .78rem; }
+.summary { margin: .45rem 0 0; font-size: .88rem; }
+.apply-when { margin: .45rem 0 0; font-size: .84rem; color: var(--mute); }
+.apply-when.due { color: var(--new); font-weight: 600; }
+
+.fitwrap { margin: .4rem 0 0; }
+.fit { font-size: .8rem; color: var(--mute); cursor: pointer; }
+.fitreasons { margin: .3rem 0 0; padding-left: 1.1rem; font-size: .8rem; color: var(--mute); }
+
+.actions { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; }
+.apply {
+  background: var(--accent); color: var(--accent-ink); text-decoration: none;
+  border-radius: 8px; padding: .4rem .9rem; font-size: .86rem; font-weight: 600;
+}
+.act.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.seen { margin: .5rem 0 0; font-size: .74rem; color: var(--mute); }
+
+.checkwrap { margin-top: 1.4rem; }
+.checkwrap > summary {
+  cursor: pointer; font-size: .9rem; font-weight: 600;
+  padding: .6rem 0; border-top: 1px solid var(--line);
+}
+.checkwrap[open] > summary { margin-bottom: .6rem; }
+
+.panels { margin-top: 1.8rem; display: grid; gap: .5rem; }
+.panel {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: .6rem .8rem;
+}
+.panel > summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
+.note { color: var(--mute); font-size: .82rem; }
+.elsewhere { display: grid; gap: .5rem; }
+.elsewhere h4 { margin: .4rem 0 .2rem; font-size: .85rem; }
+.elsewhere a { color: var(--accent); font-size: .84rem; margin-right: .8rem; }
+.pasteform { display: grid; gap: .4rem; }
+.row { display: flex; gap: .5rem; }
+.foot { margin-top: 2rem; color: var(--mute); font-size: .8rem; border-top: 1px solid var(--line); padding-top: .8rem; }
+.empty { color: var(--mute); font-size: .9rem; padding: 1rem 0; }
+
+@media (max-width: 480px) {
+  .cardhead { flex-direction: column; }
+  .controls > * { flex: 1 1 8rem; }
+}
+
+/* Directory cards: robotics startups and small funds. */
+.dirwrap { margin-top: 1.6rem; }
+.dirwrap h2 { font-size: 1rem; margin-bottom: .2rem; }
+.dirwrap > .note { margin: 0 0 .7rem; }
+.dircard .why { margin: .4rem 0 0; font-size: .84rem; color: var(--mute); }
+.dircard .routewhy { margin: .35rem 0 0; font-size: .84rem; }
+.route {
+  flex: 0 0 auto; font-size: .74rem; font-weight: 700; padding: .2rem .5rem;
+  border-radius: 999px; white-space: nowrap;
+}
+.route-apply { background: var(--fresh-bg); color: var(--fresh-ink); }
+.route-email { background: var(--open-bg); color: var(--open-ink); }
+.route-intro { background: var(--check-bg); color: var(--check-ink); }
+/* On the startups tab there are no postings, so role-only controls go away. */
+.controls.dir-only #sort,
+.controls.dir-only #term,
+.controls.dir-only #place,
+.controls.dir-only #elig { display: none; }
