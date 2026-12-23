@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:33:29+00:00",
+ "generated_at": "2026-12-23T03:19:26+00:00",
  "roles": [
   {
    "title": "Research Scientist Intern - Nextgen LLM",
@@ -1458,9 +1458,9 @@
    "evidence": "You are a penultimate-year student, or a final-year student planning to go on to a one-year master's course."
   },
   {
-   "title": "AI Engineering Intern",
+   "title": "Software Engineer Intern",
    "company": "Roku",
-   "url": "https://www.weareroku.com/jobs/8345947?gh_jid=8345947",
+   "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "You are a penultimate-year student, or a final-year student planning to go on to a one-year master's course."
@@ -1468,7 +1468,7 @@
   {
    "title": "Software Engineer Intern",
    "company": "Roku",
-   "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
+   "url": "https://www.weareroku.com/jobs/8345967?gh_jid=8345967",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "You are a penultimate-year student, or a final-year student planning to go on to a one-year master's course."
@@ -1744,14 +1744,6 @@
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "Currently pursuing or recently completed a Master's or PhD in computer science, robotics, electrical engineering or a related field, with a focus on machine learning, reinforcement learning or robotics."
-  },
-  {
-   "title": "Undergraduate Summer Scholar Intern - Data Analyst",
-   "company": "Barry's",
-   "url": "https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f",
-   "term": "Summer 2027",
-   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
-   "evidence": "Undergraduate student graduating between December 2027 and June 2028 in Computer Science, Data Science, Statistics, Economics, Business Analytics or a related field"
   },
   {
    "title": "Software Engineer Intern",
@@ -2896,14 +2888,6 @@
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "Will be an actively enrolled rising senior working toward a bachelor's degree in Data Analytics or a related field."
-  },
-  {
-   "title": "AI for Power and Ground Design Intern",
-   "company": "Synopsys",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20154",
-   "term": "Summer 2027",
-   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
-   "evidence": "Currently enrolled in a PhD program, or a recent PhD graduate, in EDA, electrical engineering, computer engineering, computer science, or a closely related field."
   },
   {
    "title": "Recording Subsystem Modeling and Optimization Intern",
