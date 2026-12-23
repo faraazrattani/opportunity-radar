@@ -1,4 +1,119 @@
 {
- "generated_at": "2026-12-23T03:19:26+00:00",
- "roles": []
+ "generated_at": "2026-12-23T18:03:51+00:00",
+ "roles": [
+  {
+   "title": "Software Engineer Intern",
+   "company": "Elucid",
+   "url": "https://elucid.applytojob.com/apply/6VSEqF73l9/Software-Engineering-Intern-Spring-2027",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Boston, MA"
+   ],
+   "term": "Spring 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-10-30",
+   "date_first_seen": "2026-10-30",
+   "summary": "",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "No description could be fetched, so class year is unknown.",
+   "standing": "freshman",
+   "badges": [],
+   "fit": 7,
+   "fit_reasons": [
+    "Spring 2027 term"
+   ],
+   "description_fetched": false,
+   "company_url": "https://simplify.jobs/c/Elucid",
+   "last_checked": "2026-12-23T18:03:27+00:00",
+   "closed": true,
+   "id": "01a62b7b735c1506",
+   "dedupe_key": "90ec130f3b0627daf246",
+   "closed_reason": "employer page returned HTTP 410"
+  },
+  {
+   "title": "R&D Special Projects Engineer Intern",
+   "company": "Austin Sensing Company",
+   "url": "https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application?embed=true",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Austin, TX"
+   ],
+   "term": "Summer 2027",
+   "category": "robotics",
+   "tabs": [
+    "robotics"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-12-07",
+   "date_first_seen": "2026-12-07",
+   "summary": "You'll work with our R&D team on prototypes that bring together mechanical design, electronics, and software. Your project could be a portable sensor mount, a fixture for comparing two hardware designs, or a tool for collecting field\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 26,
+   "fit_reasons": [
+    "Matches your interests: robotics, CAD, hardware",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Austin-Sensing-Company",
+   "last_checked": "2026-12-23T18:03:27+00:00",
+   "closed": true,
+   "id": "c55106f361b9d102",
+   "dedupe_key": "516905b082fb0428461a",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Machine Learning Research Intern - Science of Training",
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/details/200697050",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Cambridge, UK"
+   ],
+   "term": "Spring 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-12-01",
+   "date_first_seen": "2026-12-01",
+   "summary": "Machine Learning Research Intern (PhD), Science of Training, Cambridge UK - Jobs - Careers at Apple",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "freshman",
+   "badges": [],
+   "fit": 27,
+   "fit_reasons": [
+    "Matches your interests: CAD, machine learning",
+    "Uses your skills: java, javascript",
+    "Spring 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Apple",
+   "last_checked": "2026-12-23T18:03:27+00:00",
+   "closed": true,
+   "id": "cfc8926bcead14bc",
+   "dedupe_key": "78daabbf76c9700041f5",
+   "closed_reason": "employer page returned HTTP 404"
+  }
+ ]
 }

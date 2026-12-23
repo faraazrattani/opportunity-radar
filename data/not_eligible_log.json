@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:19:26+00:00",
+ "generated_at": "2026-12-23T18:03:51+00:00",
  "roles": [
   {
    "title": "Research Scientist Intern - Nextgen LLM",
@@ -1458,6 +1458,14 @@
    "evidence": "You are a penultimate-year student, or a final-year student planning to go on to a one-year master's course."
   },
   {
+   "title": "AI Engineering Intern",
+   "company": "Roku",
+   "url": "https://www.weareroku.com/jobs/8345947?gh_jid=8345947",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "You are a penultimate-year student, or a final-year student planning to go on to a one-year master's course."
+  },
+  {
    "title": "Software Engineer Intern",
    "company": "Roku",
    "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
@@ -2466,14 +2474,6 @@
    "evidence": "We are primarily seeking rising Juniors and Seniors who are interested in applying their technical skills while gaining valuable industry experience."
   },
   {
-   "title": "Senior AI Project Intern",
-   "company": "Zurich Insurance",
-   "url": "https://www.careers.zurich.com/job/Virtual-Zurich-Resilience-Solutions-Senior-AI-Project-Intern-IL/1380092957/?ats=successfactors",
-   "term": "Winter 2027",
-   "reason": "Requires a class year or degree you will not have for Winter 2027 (you would be a freshman).",
-   "evidence": "Zurich Resilience Solutions (ZRS) is currently seeking a Senior AI Project Intern to join the team in the Schaumburg or Chicago office."
-  },
-  {
    "title": "Test Systems Engineer Intern",
    "company": "DMC Engineering",
    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008",
@@ -2952,6 +2952,22 @@
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "Currently pursuing a BS, MS or PhD in Electrical Engineering, Computer Engineering, Computer Science or a related field"
+  },
+  {
+   "title": "Research Intern",
+   "company": "HCompany",
+   "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true",
+   "term": "Winter 2027",
+   "reason": "Requires a class year or degree you will not have for Winter 2027 (you would be a freshman).",
+   "evidence": "Later-stage PhD student or recent graduate in computer science or a related field"
+  },
+  {
+   "title": "Research Intern - PhD, Reinforcement Learning Team",
+   "company": "HCompany",
+   "url": "https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f/application?embed=true",
+   "term": "Winter 2027",
+   "reason": "Requires a class year or degree you will not have for Winter 2027 (you would be a freshman).",
+   "evidence": "Later-stage PhD student or recent graduate in computer science or a related field"
   },
   {
    "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
