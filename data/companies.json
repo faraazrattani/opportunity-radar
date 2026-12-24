@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:03:51+00:00",
+ "generated_at": "2026-12-24T17:52:08+00:00",
  "companies": [
   {
    "name": "CircuitHub",
@@ -355,9 +355,9 @@
    "team_size": 14,
    "stage": "Early",
    "careers_url": "",
-   "contact_email": "info@fourgrowers.com",
-   "route": "email",
-   "route_reason": "No posting right now, but they publish this address on their own site.",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
    "open_role_ids": [],
    "aum": "",
    "strategy_confirmed": false,
@@ -2543,31 +2543,6 @@
    "id": "eaf79d1c6a32a675"
   },
   {
-   "name": "Remy AI",
-   "kind": "startup",
-   "website": "https://www.tryremy.ai/",
-   "city": "San Francisco, CA",
-   "what": "Automating dexterous tasks in warehouses with AI-powered robots",
-   "team_size": 2,
-   "stage": "Early",
-   "careers_url": "",
-   "contact_email": "",
-   "route": "intro",
-   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
-   "open_role_ids": [],
-   "aum": "",
-   "strategy_confirmed": false,
-   "tags": [
-    "YC Winter 2026",
-    "Robotics",
-    "Logistics"
-   ],
-   "source": "yc",
-   "why_fit": "",
-   "date_first_seen": "2026-12-22",
-   "id": "ae3deef09cb72ca6"
-  },
-  {
    "name": "OpenVector",
    "kind": "startup",
    "website": "https://openvector.com",
@@ -4146,6 +4121,31 @@
    "id": "982c9b9cd0545515"
   },
   {
+   "name": "Mayter",
+   "kind": "startup",
+   "website": "https://Mayter.AI",
+   "city": "San Francisco, CA",
+   "what": "Robot-powered mechanic shops",
+   "team_size": 2,
+   "stage": "Early",
+   "careers_url": "",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
+   "open_role_ids": [],
+   "aum": "",
+   "strategy_confirmed": false,
+   "tags": [
+    "YC Winter 2027",
+    "Robotics",
+    "Automotive"
+   ],
+   "source": "yc",
+   "why_fit": "Hiring now",
+   "date_first_seen": "2026-12-24",
+   "id": "eff344e0c7bf6185"
+  },
+  {
    "name": "SPITA Labs",
    "kind": "startup",
    "website": "https://www.spitalabs.com",
@@ -5718,7 +5718,7 @@
     "Lending"
    ],
    "source": "yc",
-   "why_fit": "Hiring now",
+   "why_fit": "",
    "date_first_seen": "2026-12-22",
    "id": "5e0533db5da76b41"
   },
@@ -8515,9 +8515,9 @@
    "team_size": 3,
    "stage": "Strategy unconfirmed",
    "careers_url": "",
-   "contact_email": "team@hightrailcap.com",
-   "route": "email",
-   "route_reason": "No posting right now, but they publish this address on their own site.",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
    "open_role_ids": [],
    "aum": "$297M",
    "strategy_confirmed": false,
@@ -9166,9 +9166,9 @@
    "team_size": 4,
    "stage": "Strategy unconfirmed",
    "careers_url": "",
-   "contact_email": "info@blueopalcapital.com",
-   "route": "email",
-   "route_reason": "No posting right now, but they publish this address on their own site.",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
    "open_role_ids": [],
    "aum": "$499M",
    "strategy_confirmed": false,
@@ -9817,9 +9817,9 @@
    "team_size": 4,
    "stage": "Strategy unconfirmed",
    "careers_url": "",
-   "contact_email": "info@spvwealth.com",
-   "route": "email",
-   "route_reason": "No posting right now, but they publish this address on their own site.",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
    "open_role_ids": [],
    "aum": "$101M",
    "strategy_confirmed": false,
@@ -9943,9 +9943,9 @@
    "team_size": 4,
    "stage": "Strategy unconfirmed",
    "careers_url": "",
-   "contact_email": "support@oisterglobal.com",
-   "route": "email",
-   "route_reason": "No posting right now, but they publish this address on their own site.",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
    "open_role_ids": [],
    "aum": "$227M",
    "strategy_confirmed": false,
@@ -10132,9 +10132,9 @@
    "team_size": 4,
    "stage": "Strategy unconfirmed",
    "careers_url": "",
-   "contact_email": "info@twingryphonadvisors.com",
-   "route": "email",
-   "route_reason": "No posting right now, but they publish this address on their own site.",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
    "open_role_ids": [],
    "aum": "$127M",
    "strategy_confirmed": false,
@@ -10903,7 +10903,7 @@
   {
    "name": "New Paradigm Capital Management, Llc",
    "kind": "fund",
-   "website": "http://www.npcm.llc",
+   "website": "http://www.newparadigmcapitalmanagement.com",
    "city": "Great Falls, VA",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 5,
@@ -11174,7 +11174,7 @@
    "id": "f3add4edf7a9f098"
   },
   {
-   "name": "Shadowbox Logistics",
+   "name": "Shadowbox Capital Partners, Llc",
    "kind": "fund",
    "website": "http://www.shadowboxlogistics.com",
    "city": "New York, NY",
@@ -11191,8 +11191,8 @@
    "tags": [],
    "source": "sec_adv",
    "why_fit": "5 people, so a direct email reaches a decision maker.",
-   "date_first_seen": "2026-12-22",
-   "id": "9db69e5d1dfebf89"
+   "date_first_seen": "2026-12-24",
+   "id": "c608c1905e0be833"
   },
   {
    "name": "Shorebridge Capital Management, Llc",
@@ -11617,7 +11617,7 @@
   {
    "name": "Arkhouse",
    "kind": "fund",
-   "website": "https://arkhousefund.com/",
+   "website": "https://x.com/arkhouse_",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 6,
@@ -11806,7 +11806,7 @@
   {
    "name": "Cope Connelly",
    "kind": "fund",
-   "website": "https://copeconnelly.com",
+   "website": "https://govconwealth.com/",
    "city": "Arlington, VA",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 6,
@@ -11827,7 +11827,7 @@
   {
    "name": "Crossbeam Venture Partners",
    "kind": "fund",
-   "website": "https://moelisassetmanagement.com/crossbeam/",
+   "website": "https://crossbeam.vc/",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 6,
@@ -12373,7 +12373,7 @@
   {
    "name": "Republic Capital",
    "kind": "fund",
-   "website": "http://republiccapital.co",
+   "website": "https://republiccapital.medium.com/",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 6,
@@ -12941,7 +12941,7 @@
    "name": "Bornite Capital Management Lp",
    "kind": "fund",
    "website": "https://www.bornitecapital.com/",
-   "city": "New York, NY",
+   "city": "Greenwich, CT",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 7,
    "stage": "Strategy unconfirmed",
@@ -13421,27 +13421,6 @@
    "id": "8f1e424cadf29fab"
   },
   {
-   "name": "Ngc Investment Management",
-   "kind": "fund",
-   "website": "http://www.ngcim.com",
-   "city": "Darien, CT",
-   "what": "Advises private funds. Form ADV does not record the strategy.",
-   "team_size": 7,
-   "stage": "Strategy unconfirmed",
-   "careers_url": "",
-   "contact_email": "",
-   "route": "intro",
-   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
-   "open_role_ids": [],
-   "aum": "$1,047M",
-   "strategy_confirmed": false,
-   "tags": [],
-   "source": "sec_adv",
-   "why_fit": "7 people, so a direct email reaches a decision maker.",
-   "date_first_seen": "2026-12-23",
-   "id": "57f029c51173683d"
-  },
-  {
    "name": "Nihon Global Growth Partners Management, Inc.",
    "kind": "fund",
    "website": "http://www.nhggp.com",
@@ -13486,7 +13465,7 @@
   {
    "name": "Palm Drive Capital Llc",
    "kind": "fund",
-   "website": "https://x.com/PalmDriveVC",
+   "website": "http://www.palmdrive.vc",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 7,
@@ -14851,7 +14830,7 @@
   {
    "name": "Blackrock Alternatives Management, Llc",
    "kind": "fund",
-   "website": "https://www.blackrock.com",
+   "website": "https://mbank.95559.com.cn:8888/mobs6/fortune_subscription/FO0/NFO0001.html?fortuneId=IMID908aef2438eb4c45a0994745a3ff1b11&chann",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 9,
@@ -15792,6 +15771,27 @@
    "why_fit": "10 people, so a direct email reaches a decision maker.",
    "date_first_seen": "2026-12-22",
    "id": "7ab59412b7fabb10"
+  },
+  {
+   "name": "Boston Family Advisors Llc",
+   "kind": "fund",
+   "website": "http://www.bostonfamilyadvisors.com/",
+   "city": "Boston, MA",
+   "what": "Advises private funds. Form ADV does not record the strategy.",
+   "team_size": 10,
+   "stage": "Strategy unconfirmed",
+   "careers_url": "",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
+   "open_role_ids": [],
+   "aum": "$330M",
+   "strategy_confirmed": false,
+   "tags": [],
+   "source": "sec_adv",
+   "why_fit": "10 people, so a direct email reaches a decision maker.",
+   "date_first_seen": "2026-12-24",
+   "id": "a8c4cb8685249d1f"
   }
  ]
 }

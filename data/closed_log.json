@@ -1,6 +1,313 @@
 {
- "generated_at": "2026-12-23T18:03:51+00:00",
+ "generated_at": "2026-12-24T17:52:08+00:00",
  "roles": [
+  {
+   "title": "People Analytics Intern",
+   "company": "Coinbase",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=8175517",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "NYC"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-09-09",
+   "date_first_seen": "2026-09-09",
+   "summary": "",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "No description could be fetched, so class year is unknown.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 9,
+   "fit_reasons": [
+    "Summer 2027 term"
+   ],
+   "description_fetched": false,
+   "company_url": "https://simplify.jobs/c/Coinbase",
+   "last_checked": "2026-12-24T17:51:37+00:00",
+   "closed": true,
+   "id": "53f308d9dc076878",
+   "dedupe_key": "fb52ed169dec0a0ec863",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "North Atlantic Industries",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501273",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Bohemia, NY"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-09-14",
+   "date_first_seen": "2026-09-14",
+   "summary": "",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "No description could be fetched, so class year is unknown.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 9,
+   "fit_reasons": [
+    "Summer 2027 term"
+   ],
+   "description_fetched": false,
+   "company_url": "https://simplify.jobs/c/North-Atlantic-Industries",
+   "last_checked": "2026-12-24T17:51:37+00:00",
+   "closed": true,
+   "id": "a8b07997c2a3f482",
+   "dedupe_key": "848239248aaff28d6de9",
+   "closed_reason": "page says \"Job Not Found\""
+  },
+  {
+   "title": "Electrical Engineer Intern",
+   "company": "Austin Sensing Company",
+   "url": "https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application?embed=true",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Austin, TX"
+   ],
+   "term": "Summer 2027",
+   "category": "robotics",
+   "tabs": [
+    "robotics"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-12-07",
+   "date_first_seen": "2026-12-07",
+   "summary": "",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "No description could be fetched, so class year is unknown.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 9,
+   "fit_reasons": [
+    "Summer 2027 term"
+   ],
+   "description_fetched": false,
+   "company_url": "https://simplify.jobs/c/Austin-Sensing-Company",
+   "last_checked": "2026-12-24T17:51:37+00:00",
+   "closed": true,
+   "id": "998f42aa128064d8",
+   "dedupe_key": "933156525b29256182a2",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Embedded Software Engineer Intern",
+   "company": "North Atlantic Industries",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Bohemia, NY"
+   ],
+   "term": "Spring 2027",
+   "category": "robotics",
+   "tabs": [
+    "robotics",
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-11-12",
+   "date_first_seen": "2026-11-12",
+   "summary": "",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "No description could be fetched, so class year is unknown.",
+   "standing": "freshman",
+   "badges": [],
+   "fit": 19,
+   "fit_reasons": [
+    "Matches your interests: embedded",
+    "Spring 2027 term"
+   ],
+   "description_fetched": false,
+   "company_url": "https://simplify.jobs/c/North-Atlantic-Industries",
+   "last_checked": "2026-12-24T17:51:37+00:00",
+   "closed": true,
+   "id": "10bd724ba6ad20c2",
+   "dedupe_key": "6cfdaa288a1424bd4e49",
+   "closed_reason": "page says \"Job Not Found\""
+  },
+  {
+   "title": "Summer Intern - Reporting & Analytics",
+   "company": "Westinghouse Electric Company",
+   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Cranberry Township, PA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$25.40 to $29.00 per hour",
+   "deadline": "",
+   "date_posted": "2026-12-09",
+   "date_first_seen": "2026-12-09",
+   "summary": "Through mentoring and guided project work, you will learn how to gather business requirements, work with enterprise data, develop data models, create reports and dashboards, test and troubleshoot solutions, and communicate analytical\u2026",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Pursuing a bachelor's degree in Information Technology, Computer Science or equivalent",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "rising sophomore",
+   "badges": [
+    "ITAR / export control"
+   ],
+   "fit": 19,
+   "fit_reasons": [
+    "Summer 2027 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Westinghouse-Electric-Company",
+   "last_checked": "2026-12-24T17:51:37+00:00",
+   "closed": true,
+   "id": "79b4251cba3dfc32",
+   "dedupe_key": "2e8bcb531c0d949e632f",
+   "closed_reason": "page says \"no longer accepting applications\""
+  },
+  {
+   "title": "Legal Technology & AI Intern",
+   "company": "Panasonic Holdings",
+   "url": "https://careers.na.panasonic.com/jobs/56136?icims=1&lang=en-us",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "New Jersey"
+   ],
+   "term": "Winter 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-12-14",
+   "date_first_seen": "2026-12-14",
+   "summary": "",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "No description could be fetched, so class year is unknown.",
+   "standing": "freshman",
+   "badges": [],
+   "fit": 6,
+   "fit_reasons": [
+    "Winter 2027 term"
+   ],
+   "description_fetched": false,
+   "company_url": "https://simplify.jobs/c/Panasonic",
+   "last_checked": "2026-12-24T17:51:37+00:00",
+   "closed": true,
+   "id": "40bc9b5c33740803",
+   "dedupe_key": "57cfd998f823cc2ae200",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "AIM Investment Systems Analyst Intern",
+   "company": "Allianz",
+   "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Minneapolis, MN"
+   ],
+   "term": "Summer 2027",
+   "category": "funds",
+   "tabs": [
+    "funds",
+    "software"
+   ],
+   "remote": false,
+   "pay": "$25/hr",
+   "deadline": "",
+   "date_posted": "2026-12-11",
+   "date_first_seen": "2026-12-11",
+   "summary": "Summer 2027 AIM Investment Systems Analyst Internship | Fully Onsite Job Details | AZGROUPPROD",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Pursuing an undergraduate or graduate degree in mathematics, finance/accounting, economics, computer science, management information systems, actuarial science, engineering, or related technical field",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 31,
+   "fit_reasons": [
+    "Matches your interests: automation",
+    "Uses your skills: python, java, javascript",
+    "Summer 2027 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Allianz",
+   "last_checked": "2026-12-24T17:51:37+00:00",
+   "closed": true,
+   "id": "a958cbde34c24688",
+   "dedupe_key": "5d2030ac831bcfc10edc",
+   "closed_reason": "page says \"this posting is no longer available\""
+  },
+  {
+   "title": "Electronics Design Engineer Intern",
+   "company": "Heron Power",
+   "url": "http://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1/application?embed=true",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Scotts Valley, CA"
+   ],
+   "term": "Spring 2028",
+   "category": "robotics",
+   "tabs": [
+    "robotics"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-12-23",
+   "date_first_seen": "2026-12-23",
+   "summary": "As an electrical engineer intern, you will be responsible for participating in subsystem architecture design, design and analysis/simulation of subcircuits, ECAD library management, layout, schematic capture and performing component and\u2026",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Currently pursuing a bachelors or masters in Electrical Engineering.",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "sophomore",
+   "badges": [],
+   "fit": 29,
+   "fit_reasons": [
+    "Matches your interests: firmware, CAD, hardware",
+    "Spring 2028 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Heron-Power",
+   "last_checked": "2026-12-24T17:51:37+00:00",
+   "closed": true,
+   "id": "29d2b46e9e470fa5",
+   "dedupe_key": "c0b356d8048e2e1d0aa6",
+   "closed_reason": "employer page returned HTTP 404"
+  },
   {
    "title": "Software Engineer Intern",
    "company": "Elucid",
