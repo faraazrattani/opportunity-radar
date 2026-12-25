@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-24T17:52:08+00:00",
+ "generated_at": "2026-12-25T17:49:38+00:00",
  "target_year": 2027,
  "counts": {
-  "collected": 3279,
-  "after_dedupe": 3032,
-  "duplicates_removed": 247,
-  "off_topic_dropped": 491,
-  "shown": 2073,
-  "not_eligible": 468,
+  "collected": 3355,
+  "after_dedupe": 3109,
+  "duplicates_removed": 246,
+  "off_topic_dropped": 515,
+  "shown": 2128,
+  "not_eligible": 466,
   "startups": 276,
   "small_funds": 400,
-  "still_listed_from_before": 62,
-  "confirmed_closed": 11
+  "still_listed_from_before": 75,
+  "confirmed_closed": 26
  },
  "sources": [
   {
    "name": "github_feeds:SimplifyJobs",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:21.973517+00:00",
-   "raw_count": 18467,
-   "kept_count": 2971
+   "checked_at": "2026-12-25T17:33:26.710131+00:00",
+   "raw_count": 18549,
+   "kept_count": 3045
   },
   {
    "name": "greenhouse:waymo",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:22.316058+00:00",
+   "checked_at": "2026-12-25T17:33:27.084074+00:00",
    "raw_count": 304,
    "kept_count": 40
   },
@@ -34,7 +34,7 @@
    "name": "greenhouse:nuro",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:22.483750+00:00",
+   "checked_at": "2026-12-25T17:33:27.354915+00:00",
    "raw_count": 99,
    "kept_count": 1
   },
@@ -42,7 +42,7 @@
    "name": "greenhouse:agilityrobotics",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:22.793185+00:00",
+   "checked_at": "2026-12-25T17:33:27.563133+00:00",
    "raw_count": 55,
    "kept_count": 0
   },
@@ -50,15 +50,15 @@
    "name": "greenhouse:apptronik",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:23.193147+00:00",
-   "raw_count": 83,
+   "checked_at": "2026-12-25T17:33:27.960795+00:00",
+   "raw_count": 84,
    "kept_count": 0
   },
   {
    "name": "greenhouse:figureai",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:23.579303+00:00",
+   "checked_at": "2026-12-25T17:33:28.359445+00:00",
    "raw_count": 116,
    "kept_count": 10
   },
@@ -66,7 +66,7 @@
    "name": "greenhouse:pathrobotics",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:23.978361+00:00",
+   "checked_at": "2026-12-25T17:33:28.760020+00:00",
    "raw_count": 88,
    "kept_count": 1
   },
@@ -74,7 +74,7 @@
    "name": "greenhouse:formlabs",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:24.389639+00:00",
+   "checked_at": "2026-12-25T17:33:29.158394+00:00",
    "raw_count": 302,
    "kept_count": 27
   },
@@ -82,7 +82,7 @@
    "name": "greenhouse:markforged",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:24.881610+00:00",
+   "checked_at": "2026-12-25T17:33:29.638720+00:00",
    "raw_count": 4,
    "kept_count": 0
   },
@@ -90,15 +90,15 @@
    "name": "greenhouse:andurilindustries",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:25.164420+00:00",
-   "raw_count": 2650,
+   "checked_at": "2026-12-25T17:33:29.945444+00:00",
+   "raw_count": 2649,
    "kept_count": 36
   },
   {
    "name": "greenhouse:astranis",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:27.139692+00:00",
+   "checked_at": "2026-12-25T17:33:31.817129+00:00",
    "raw_count": 143,
    "kept_count": 28
   },
@@ -106,7 +106,7 @@
    "name": "greenhouse:ursamajor",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:27.255609+00:00",
+   "checked_at": "2026-12-25T17:33:31.957968+00:00",
    "raw_count": 121,
    "kept_count": 5
   },
@@ -114,7 +114,7 @@
    "name": "greenhouse:lucidmotors",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:27.723375+00:00",
+   "checked_at": "2026-12-25T17:33:32.329291+00:00",
    "raw_count": 613,
    "kept_count": 30
   },
@@ -122,7 +122,7 @@
    "name": "lever:dexterity",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:28.504659+00:00",
+   "checked_at": "2026-12-25T17:33:33.183361+00:00",
    "raw_count": 5,
    "kept_count": 0
   },
@@ -130,7 +130,7 @@
    "name": "ashby:physicalintelligence",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:28.527711+00:00",
+   "checked_at": "2026-12-25T17:33:33.459221+00:00",
    "raw_count": 40,
    "kept_count": 0
   },
@@ -138,7 +138,7 @@
    "name": "ashby:cobot",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:28.567533+00:00",
+   "checked_at": "2026-12-25T17:33:33.594449+00:00",
    "raw_count": 23,
    "kept_count": 11
   },
@@ -146,7 +146,7 @@
    "name": "ashby:standardbots",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:29.024135+00:00",
+   "checked_at": "2026-12-25T17:33:33.925817+00:00",
    "raw_count": 27,
    "kept_count": 0
   },
@@ -154,47 +154,47 @@
    "name": "greenhouse:stripe",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:29.434228+00:00",
-   "raw_count": 724,
+   "checked_at": "2026-12-25T17:33:34.328735+00:00",
+   "raw_count": 721,
    "kept_count": 6
   },
   {
    "name": "greenhouse:databricks",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:29.690769+00:00",
-   "raw_count": 721,
+   "checked_at": "2026-12-25T17:33:34.681556+00:00",
+   "raw_count": 719,
    "kept_count": 8
   },
   {
    "name": "greenhouse:datadog",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:30.139532+00:00",
-   "raw_count": 378,
+   "checked_at": "2026-12-25T17:33:35.070761+00:00",
+   "raw_count": 375,
    "kept_count": 0
   },
   {
    "name": "greenhouse:cloudflare",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:30.428639+00:00",
-   "raw_count": 544,
+   "checked_at": "2026-12-25T17:33:35.316431+00:00",
+   "raw_count": 542,
    "kept_count": 0
   },
   {
    "name": "greenhouse:mongodb",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:30.973630+00:00",
-   "raw_count": 443,
+   "checked_at": "2026-12-25T17:33:35.907814+00:00",
+   "raw_count": 441,
    "kept_count": 7
   },
   {
    "name": "greenhouse:elastic",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:31.369422+00:00",
+   "checked_at": "2026-12-25T17:33:36.157975+00:00",
    "raw_count": 316,
    "kept_count": 0
   },
@@ -202,15 +202,15 @@
    "name": "greenhouse:gitlab",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:31.683696+00:00",
-   "raw_count": 245,
+   "checked_at": "2026-12-25T17:33:36.539331+00:00",
+   "raw_count": 246,
    "kept_count": 0
   },
   {
    "name": "greenhouse:dropbox",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:31.994392+00:00",
+   "checked_at": "2026-12-25T17:33:36.882221+00:00",
    "raw_count": 82,
    "kept_count": 1
   },
@@ -218,7 +218,7 @@
    "name": "greenhouse:twilio",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:32.363399+00:00",
+   "checked_at": "2026-12-25T17:33:37.246046+00:00",
    "raw_count": 111,
    "kept_count": 0
   },
@@ -226,15 +226,15 @@
    "name": "greenhouse:brex",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:32.725347+00:00",
-   "raw_count": 282,
+   "checked_at": "2026-12-25T17:33:37.623352+00:00",
+   "raw_count": 283,
    "kept_count": 0
   },
   {
    "name": "greenhouse:affirm",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:33.147234+00:00",
+   "checked_at": "2026-12-25T17:33:38.158483+00:00",
    "raw_count": 202,
    "kept_count": 2
   },
@@ -242,7 +242,7 @@
    "name": "greenhouse:robinhood",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:33.550902+00:00",
+   "checked_at": "2026-12-25T17:33:38.448095+00:00",
    "raw_count": 218,
    "kept_count": 24
   },
@@ -250,7 +250,7 @@
    "name": "greenhouse:coinbase",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:33.982123+00:00",
+   "checked_at": "2026-12-25T17:33:38.931283+00:00",
    "raw_count": 214,
    "kept_count": 11
   },
@@ -258,7 +258,7 @@
    "name": "greenhouse:figma",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:34.355995+00:00",
+   "checked_at": "2026-12-25T17:33:39.246198+00:00",
    "raw_count": 152,
    "kept_count": 3
   },
@@ -266,7 +266,7 @@
    "name": "greenhouse:airtable",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:34.729003+00:00",
+   "checked_at": "2026-12-25T17:33:39.633486+00:00",
    "raw_count": 10,
    "kept_count": 0
   },
@@ -274,15 +274,15 @@
    "name": "greenhouse:asana",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:35.079933+00:00",
-   "raw_count": 118,
+   "checked_at": "2026-12-25T17:33:39.989176+00:00",
+   "raw_count": 117,
    "kept_count": 3
   },
   {
    "name": "greenhouse:scaleai",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:35.535279+00:00",
+   "checked_at": "2026-12-25T17:33:40.425631+00:00",
    "raw_count": 145,
    "kept_count": 2
   },
@@ -290,15 +290,15 @@
    "name": "greenhouse:pinterest",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:35.932676+00:00",
-   "raw_count": 134,
+   "checked_at": "2026-12-25T17:33:40.835777+00:00",
+   "raw_count": 136,
    "kept_count": 0
   },
   {
    "name": "greenhouse:reddit",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:36.335214+00:00",
+   "checked_at": "2026-12-25T17:33:41.229857+00:00",
    "raw_count": 170,
    "kept_count": 0
   },
@@ -306,7 +306,7 @@
    "name": "greenhouse:discord",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:36.734979+00:00",
+   "checked_at": "2026-12-25T17:33:41.640837+00:00",
    "raw_count": 27,
    "kept_count": 0
   },
@@ -314,7 +314,7 @@
    "name": "greenhouse:instacart",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:37.085948+00:00",
+   "checked_at": "2026-12-25T17:33:41.993713+00:00",
    "raw_count": 67,
    "kept_count": 0
   },
@@ -322,7 +322,7 @@
    "name": "greenhouse:lyft",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:37.536938+00:00",
+   "checked_at": "2026-12-25T17:33:42.405649+00:00",
    "raw_count": 154,
    "kept_count": 13
   },
@@ -330,15 +330,15 @@
    "name": "greenhouse:samsara",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:37.930986+00:00",
-   "raw_count": 308,
+   "checked_at": "2026-12-25T17:33:42.943822+00:00",
+   "raw_count": 314,
    "kept_count": 0
   },
   {
    "name": "greenhouse:verkada",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:38.406641+00:00",
+   "checked_at": "2026-12-25T17:33:43.323051+00:00",
    "raw_count": 364,
    "kept_count": 6
   },
@@ -346,15 +346,15 @@
    "name": "ashby:openai",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:38.802539+00:00",
-   "raw_count": 884,
+   "checked_at": "2026-12-25T17:33:43.712399+00:00",
+   "raw_count": 878,
    "kept_count": 0
   },
   {
    "name": "ashby:ramp",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:39.047181+00:00",
+   "checked_at": "2026-12-25T17:33:43.944636+00:00",
    "raw_count": 178,
    "kept_count": 0
   },
@@ -362,7 +362,7 @@
    "name": "ashby:notion",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:39.271909+00:00",
+   "checked_at": "2026-12-25T17:33:44.192177+00:00",
    "raw_count": 174,
    "kept_count": 4
   },
@@ -370,7 +370,7 @@
    "name": "ashby:linear",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:39.662013+00:00",
+   "checked_at": "2026-12-25T17:33:44.596348+00:00",
    "raw_count": 30,
    "kept_count": 0
   },
@@ -378,7 +378,7 @@
    "name": "ashby:vercel",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:40.022756+00:00",
+   "checked_at": "2026-12-25T17:33:44.934484+00:00",
    "raw_count": 0,
    "kept_count": 0
   },
@@ -386,15 +386,15 @@
    "name": "ashby:cohere",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:40.416451+00:00",
-   "raw_count": 139,
+   "checked_at": "2026-12-25T17:33:45.331287+00:00",
+   "raw_count": 141,
    "kept_count": 0
   },
   {
    "name": "lever:palantir",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:40.858703+00:00",
+   "checked_at": "2026-12-25T17:33:45.816895+00:00",
    "raw_count": 315,
    "kept_count": 0
   },
@@ -402,7 +402,7 @@
    "name": "greenhouse:drweng",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:41.221696+00:00",
+   "checked_at": "2026-12-25T17:33:46.200079+00:00",
    "raw_count": 138,
    "kept_count": 0
   },
@@ -410,7 +410,7 @@
    "name": "greenhouse:imc",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:41.301407+00:00",
+   "checked_at": "2026-12-25T17:33:46.290870+00:00",
    "raw_count": 141,
    "kept_count": 6
   },
@@ -418,7 +418,7 @@
    "name": "greenhouse:optiver",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:41.692891+00:00",
+   "checked_at": "2026-12-25T17:33:46.690664+00:00",
    "raw_count": 0,
    "kept_count": 0
   },
@@ -426,7 +426,7 @@
    "name": "greenhouse:optiverus",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:42.064384+00:00",
+   "checked_at": "2026-12-25T17:33:47.056920+00:00",
    "raw_count": 131,
    "kept_count": 3
   },
@@ -434,7 +434,7 @@
    "name": "greenhouse:akunacapital",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:42.540606+00:00",
+   "checked_at": "2026-12-25T17:33:47.510419+00:00",
    "raw_count": 31,
    "kept_count": 1
   },
@@ -442,7 +442,7 @@
    "name": "greenhouse:towerresearchcapital",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:42.872407+00:00",
+   "checked_at": "2026-12-25T17:33:47.865052+00:00",
    "raw_count": 89,
    "kept_count": 3
   },
@@ -450,7 +450,7 @@
    "name": "greenhouse:jumptrading",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:43.291055+00:00",
+   "checked_at": "2026-12-25T17:33:48.288723+00:00",
    "raw_count": 57,
    "kept_count": 0
   },
@@ -458,7 +458,7 @@
    "name": "greenhouse:fiveringsllc",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:43.673507+00:00",
+   "checked_at": "2026-12-25T17:33:48.727941+00:00",
    "raw_count": 22,
    "kept_count": 1
   },
@@ -466,7 +466,7 @@
    "name": "greenhouse:schonfeld",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:44.070935+00:00",
+   "checked_at": "2026-12-25T17:33:49.060481+00:00",
    "raw_count": 60,
    "kept_count": 0
   },
@@ -474,15 +474,15 @@
    "name": "greenhouse:point72",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:44.495735+00:00",
-   "raw_count": 197,
-   "kept_count": 7
+   "checked_at": "2026-12-25T17:33:49.485042+00:00",
+   "raw_count": 202,
+   "kept_count": 9
   },
   {
    "name": "greenhouse:squarepointcapital",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:44.915440+00:00",
+   "checked_at": "2026-12-25T17:33:49.913644+00:00",
    "raw_count": 84,
    "kept_count": 0
   },
@@ -490,7 +490,7 @@
    "name": "greenhouse:diligentrobotics",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:45.289581+00:00",
+   "checked_at": "2026-12-25T17:33:50.276081+00:00",
    "raw_count": 2,
    "kept_count": 0
   },
@@ -498,7 +498,7 @@
    "name": "greenhouse:nimblerobotics",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:45.675509+00:00",
+   "checked_at": "2026-12-25T17:33:50.660486+00:00",
    "raw_count": 34,
    "kept_count": 0
   },
@@ -506,7 +506,7 @@
    "name": "greenhouse:locusrobotics",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:46.081963+00:00",
+   "checked_at": "2026-12-25T17:33:51.069945+00:00",
    "raw_count": 8,
    "kept_count": 0
   },
@@ -514,7 +514,7 @@
    "name": "greenhouse:motional",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:46.470364+00:00",
+   "checked_at": "2026-12-25T17:33:51.457076+00:00",
    "raw_count": 76,
    "kept_count": 0
   },
@@ -522,7 +522,7 @@
    "name": "greenhouse:divergent",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:46.903722+00:00",
+   "checked_at": "2026-12-25T17:33:51.881850+00:00",
    "raw_count": 141,
    "kept_count": 6
   },
@@ -530,7 +530,7 @@
    "name": "greenhouse:tulip",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:47.339415+00:00",
+   "checked_at": "2026-12-25T17:33:52.391280+00:00",
    "raw_count": 62,
    "kept_count": 0
   },
@@ -538,7 +538,7 @@
    "name": "greenhouse:fortrobotics",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:47.682548+00:00",
+   "checked_at": "2026-12-25T17:33:52.672788+00:00",
    "raw_count": 6,
    "kept_count": 0
   },
@@ -546,7 +546,7 @@
    "name": "ashby:monumental",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:48.069308+00:00",
+   "checked_at": "2026-12-25T17:33:53.058660+00:00",
    "raw_count": 11,
    "kept_count": 0
   },
@@ -554,7 +554,7 @@
    "name": "ashby:reflexrobotics",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:48.199844+00:00",
+   "checked_at": "2026-12-25T17:33:53.122544+00:00",
    "raw_count": 8,
    "kept_count": 0
   },
@@ -562,7 +562,7 @@
    "name": "lever:osaro",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:48.566782+00:00",
+   "checked_at": "2026-12-25T17:33:53.519595+00:00",
    "raw_count": 9,
    "kept_count": 0
   },
@@ -570,7 +570,7 @@
    "name": "greenhouse:walleyecapital",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:48.580815+00:00",
+   "checked_at": "2026-12-25T17:33:53.583895+00:00",
    "raw_count": 0,
    "kept_count": 0
   },
@@ -578,7 +578,7 @@
    "name": "greenhouse:marshallwace",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:48.633426+00:00",
+   "checked_at": "2026-12-25T17:33:53.644329+00:00",
    "raw_count": 0,
    "kept_count": 0
   },
@@ -586,7 +586,7 @@
    "name": "greenhouse:mangroup",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:49.019511+00:00",
+   "checked_at": "2026-12-25T17:33:54.041708+00:00",
    "raw_count": 55,
    "kept_count": 0
   },
@@ -594,7 +594,7 @@
    "name": "greenhouse:winton",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:49.445716+00:00",
+   "checked_at": "2026-12-25T17:33:54.461842+00:00",
    "raw_count": 9,
    "kept_count": 0
   },
@@ -602,7 +602,7 @@
    "name": "greenhouse:gsacapital",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:49.821811+00:00",
+   "checked_at": "2026-12-25T17:33:54.837958+00:00",
    "raw_count": 10,
    "kept_count": 2
   },
@@ -610,7 +610,7 @@
    "name": "greenhouse:virtu",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:50.225277+00:00",
+   "checked_at": "2026-12-25T17:33:55.244722+00:00",
    "raw_count": 41,
    "kept_count": 0
   },
@@ -618,7 +618,7 @@
    "name": "greenhouse:flowtraders",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:50.657704+00:00",
+   "checked_at": "2026-12-25T17:33:55.694597+00:00",
    "raw_count": 42,
    "kept_count": 0
   },
@@ -626,7 +626,7 @@
    "name": "greenhouse:vaticlabs",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:51.047832+00:00",
+   "checked_at": "2026-12-25T17:33:56.054877+00:00",
    "raw_count": 4,
    "kept_count": 0
   },
@@ -634,7 +634,7 @@
    "name": "ashby:hrt",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:51.424056+00:00",
+   "checked_at": "2026-12-25T17:33:56.438568+00:00",
    "raw_count": 0,
    "kept_count": 0
   },
@@ -642,7 +642,7 @@
    "name": "greenhouse:mercury",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:51.544065+00:00",
+   "checked_at": "2026-12-25T17:33:56.538118+00:00",
    "raw_count": 54,
    "kept_count": 0
   },
@@ -650,7 +650,7 @@
    "name": "greenhouse:gusto",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:51.845504+00:00",
+   "checked_at": "2026-12-25T17:33:56.908617+00:00",
    "raw_count": 87,
    "kept_count": 0
   },
@@ -658,7 +658,7 @@
    "name": "greenhouse:cockroachlabs",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:52.255675+00:00",
+   "checked_at": "2026-12-25T17:33:57.273909+00:00",
    "raw_count": 7,
    "kept_count": 0
   },
@@ -666,7 +666,7 @@
    "name": "greenhouse:starburst",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:52.624019+00:00",
+   "checked_at": "2026-12-25T17:33:57.642288+00:00",
    "raw_count": 29,
    "kept_count": 0
   },
@@ -674,7 +674,7 @@
    "name": "greenhouse:fivetran",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:53.034984+00:00",
+   "checked_at": "2026-12-25T17:33:58.047110+00:00",
    "raw_count": 170,
    "kept_count": 0
   },
@@ -682,7 +682,7 @@
    "name": "ashby:replit",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:53.533425+00:00",
+   "checked_at": "2026-12-25T17:33:58.522140+00:00",
    "raw_count": 31,
    "kept_count": 0
   },
@@ -690,7 +690,7 @@
    "name": "ashby:modal",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:53.563034+00:00",
+   "checked_at": "2026-12-25T17:33:58.548799+00:00",
    "raw_count": 73,
    "kept_count": 0
   },
@@ -698,7 +698,7 @@
    "name": "ashby:pinecone",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:53.960826+00:00",
+   "checked_at": "2026-12-25T17:33:58.990790+00:00",
    "raw_count": 10,
    "kept_count": 0
   },
@@ -706,7 +706,7 @@
    "name": "ashby:supabase",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:54.349764+00:00",
+   "checked_at": "2026-12-25T17:33:59.395289+00:00",
    "raw_count": 78,
    "kept_count": 0
   },
@@ -714,7 +714,7 @@
    "name": "ashby:neon",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:54.766131+00:00",
+   "checked_at": "2026-12-25T17:33:59.795512+00:00",
    "raw_count": 1,
    "kept_count": 0
   },
@@ -722,7 +722,7 @@
    "name": "ashby:render",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:55.233462+00:00",
+   "checked_at": "2026-12-25T17:34:00.185618+00:00",
    "raw_count": 48,
    "kept_count": 0
   },
@@ -730,7 +730,7 @@
    "name": "ashby:railway",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:55.570672+00:00",
+   "checked_at": "2026-12-25T17:34:00.555925+00:00",
    "raw_count": 7,
    "kept_count": 0
   },
@@ -738,7 +738,7 @@
    "name": "ashby:hex",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:37:55.950822+00:00",
+   "checked_at": "2026-12-25T17:34:00.941766+00:00",
    "raw_count": 40,
    "kept_count": 0
   },
@@ -746,7 +746,7 @@
    "name": "startups:yc",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:51:14.675426+00:00",
+   "checked_at": "2026-12-25T17:48:20.012475+00:00",
    "raw_count": 272,
    "kept_count": 272
   },
@@ -754,7 +754,7 @@
    "name": "startups:hn",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:51:15.861396+00:00",
+   "checked_at": "2026-12-25T17:48:22.570214+00:00",
    "raw_count": 4,
    "kept_count": 4
   },
@@ -762,16 +762,16 @@
    "name": "startups:portfolios",
    "ok": true,
    "error": "",
-   "checked_at": "2026-12-24T17:51:15.861419+00:00",
+   "checked_at": "2026-12-25T17:48:22.570260+00:00",
    "raw_count": 0,
    "kept_count": 0
   },
   {
    "name": "sec_adv",
    "ok": true,
-   "error": "from IA_FIRM_SEC_Feed_12_24_2026.xml.gz",
-   "checked_at": "2026-12-24T17:51:18.921291+00:00",
-   "raw_count": 7547,
+   "error": "from IA_FIRM_SEC_Feed_12_25_2026.xml.gz",
+   "checked_at": "2026-12-25T17:48:25.626409+00:00",
+   "raw_count": 7549,
    "kept_count": 400
   }
  ],

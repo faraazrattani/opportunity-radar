@@ -1,6 +1,576 @@
 {
- "generated_at": "2026-12-24T17:52:08+00:00",
+ "generated_at": "2026-12-25T17:49:38+00:00",
  "roles": [
+  {
+   "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7667933770625599749",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-03",
+   "date_first_seen": "2026-08-03",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 24,
+   "fit_reasons": [
+    "Matches your interests: CAD, machine learning",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "f0e250e315a61f35",
+   "dedupe_key": "0dd2718cd89f8486ed0c",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Data Science Intern - TikTok Live",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7669700822370945333",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-04",
+   "date_first_seen": "2026-08-04",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "947072b441c1417b",
+   "dedupe_key": "41eaacaa5fa59c9c8d95",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7668584161852229893",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-03",
+   "date_first_seen": "2026-08-03",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "4025f25810037994",
+   "dedupe_key": "0fec08fc25c1925d385f",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Software Engineer Intern - Social Friending",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7667935399050692917",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-03",
+   "date_first_seen": "2026-08-03",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "73c7709277f72454",
+   "dedupe_key": "aebd030fe2cc61d18b0d",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Backend Software Engineer Intern",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7667934635573692725",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-03",
+   "date_first_seen": "2026-08-03",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "a5e92cbe7ac5468e",
+   "dedupe_key": "1ce4fccbc926ba8f417a",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Machine Learning Scientist Intern",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7667934169444485429",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-03",
+   "date_first_seen": "2026-08-03",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 24,
+   "fit_reasons": [
+    "Matches your interests: CAD, machine learning",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "2a0c6e5663b83507",
+   "dedupe_key": "096724190f535c19d2a6",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Product Manager Intern - Pgc",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7673365923163638069",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-24",
+   "date_first_seen": "2026-08-24",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "27382efbfd62754a",
+   "dedupe_key": "950740cd20eef3009054",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Product Operations Intern",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7704784971953916213",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "LA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-11-07",
+   "date_first_seen": "2026-11-07",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "1be3c719fa611d35",
+   "dedupe_key": "a946ed81879ac3f6d963",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Backend Software Engineer Intern - Innovative Growth",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7667934860750063925",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-03",
+   "date_first_seen": "2026-08-03",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "2e9ee6b52abd4c8c",
+   "dedupe_key": "5aa6f38529ec09b966d0",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7668445566565321013",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-03",
+   "date_first_seen": "2026-08-03",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "c876f3faf19179c8",
+   "dedupe_key": "dfa3af481fd662249ce7",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7667934792727906565",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-03",
+   "date_first_seen": "2026-08-03",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "3e45f5808a467b27",
+   "dedupe_key": "8a19e12eee93e0ebbc8e",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Backend Software Engineer Intern - Digital Content Center",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7667934302872537397",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-03",
+   "date_first_seen": "2026-08-03",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "57b52bc4a91d7ecc",
+   "dedupe_key": "43fb55e302861440c4c0",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Backend Software Engineer Intern - Product Infrastructure",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7667935633764370741",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-04",
+   "date_first_seen": "2026-08-04",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "f01d390b63f82fc4",
+   "dedupe_key": "3fa36aa22358b53a6ae0",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Machine Learning Scientist Intern - Local Services",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7703925583541979445",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-11-13",
+   "date_first_seen": "2026-11-13",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 24,
+   "fit_reasons": [
+    "Matches your interests: CAD, machine learning",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "9f85f03180a493a8",
+   "dedupe_key": "9e49bcd5a0b23833a233",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
+  {
+   "title": "Product Manager Intern - Pgc",
+   "company": "TikTok",
+   "url": "https://lifeattiktok.com/search/7673365416605010229",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "LA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-08-24",
+   "date_first_seen": "2026-08-24",
+   "summary": "The role you're looking for is no longer accepting applications. Job openings close when a team finds their match or hiring plans change. Explore similar roles on our jobs page, or ask our AI assistant to recommend something that fits\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 15,
+   "fit_reasons": [
+    "Matches your interests: CAD",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/TikTok",
+   "last_checked": "2026-12-25T17:49:05+00:00",
+   "closed": true,
+   "id": "7a640efa324c8cc0",
+   "dedupe_key": "6c457d5238bb7b0e8828",
+   "closed_reason": "page says \"This role is no longer available\""
+  },
   {
    "title": "People Analytics Intern",
    "company": "Coinbase",
