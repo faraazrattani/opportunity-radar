@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:49:38+00:00",
+ "generated_at": "2026-12-26T17:04:29+00:00",
  "companies": [
   {
    "name": "CircuitHub",
@@ -10903,7 +10903,7 @@
   {
    "name": "New Paradigm Capital Management, Llc",
    "kind": "fund",
-   "website": "http://www.npcm.llc",
+   "website": "http://www.newparadigmcapitalmanagement.com",
    "city": "Great Falls, VA",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 5,
@@ -11617,7 +11617,7 @@
   {
    "name": "Arkhouse",
    "kind": "fund",
-   "website": "https://arkhousefund.com/",
+   "website": "https://x.com/arkhouse_",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 6,
@@ -11806,7 +11806,7 @@
   {
    "name": "Cope Connelly",
    "kind": "fund",
-   "website": "https://copeconnelly.com",
+   "website": "https://govconwealth.com/",
    "city": "Arlington, VA",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 6,
@@ -11827,7 +11827,7 @@
   {
    "name": "Crossbeam Venture Partners",
    "kind": "fund",
-   "website": "https://moelisassetmanagement.com/crossbeam/",
+   "website": "https://crossbeam.vc/",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 6,
@@ -12373,7 +12373,7 @@
   {
    "name": "Republic Capital",
    "kind": "fund",
-   "website": "http://republiccapital.co",
+   "website": "https://republiccapital.medium.com/",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 6,
@@ -13421,27 +13421,6 @@
    "id": "8f1e424cadf29fab"
   },
   {
-   "name": "Ngc Investment Management",
-   "kind": "fund",
-   "website": "http://www.ngcim.com",
-   "city": "Darien, CT",
-   "what": "Advises private funds. Form ADV does not record the strategy.",
-   "team_size": 7,
-   "stage": "Strategy unconfirmed",
-   "careers_url": "",
-   "contact_email": "",
-   "route": "intro",
-   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
-   "open_role_ids": [],
-   "aum": "$1,047M",
-   "strategy_confirmed": false,
-   "tags": [],
-   "source": "sec_adv",
-   "why_fit": "7 people, so a direct email reaches a decision maker.",
-   "date_first_seen": "2026-12-25",
-   "id": "57f029c51173683d"
-  },
-  {
    "name": "Nihon Global Growth Partners Management, Inc.",
    "kind": "fund",
    "website": "http://www.nhggp.com",
@@ -13486,7 +13465,7 @@
   {
    "name": "Palm Drive Capital Llc",
    "kind": "fund",
-   "website": "https://x.com/PalmDriveVC",
+   "website": "http://www.palmdrive.vc",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 7,
@@ -14851,7 +14830,7 @@
   {
    "name": "Blackrock Alternatives Management, Llc",
    "kind": "fund",
-   "website": "https://www.blackrock.com",
+   "website": "https://mbank.95559.com.cn:8888/mobs6/fortune_subscription/FO0/NFO0001.html?fortuneId=IMID908aef2438eb4c45a0994745a3ff1b11&chann",
    "city": "New York, NY",
    "what": "Advises private funds. Form ADV does not record the strategy.",
    "team_size": 9,
@@ -15792,6 +15771,27 @@
    "why_fit": "10 people, so a direct email reaches a decision maker.",
    "date_first_seen": "2026-12-22",
    "id": "7ab59412b7fabb10"
+  },
+  {
+   "name": "Boston Family Advisors Llc",
+   "kind": "fund",
+   "website": "http://www.bostonfamilyadvisors.com/",
+   "city": "Boston, MA",
+   "what": "Advises private funds. Form ADV does not record the strategy.",
+   "team_size": 10,
+   "stage": "Strategy unconfirmed",
+   "careers_url": "",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
+   "open_role_ids": [],
+   "aum": "$330M",
+   "strategy_confirmed": false,
+   "tags": [],
+   "source": "sec_adv",
+   "why_fit": "10 people, so a direct email reaches a decision maker.",
+   "date_first_seen": "2026-12-26",
+   "id": "a8c4cb8685249d1f"
   }
  ]
 }
