@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:04:29+00:00",
+ "generated_at": "2026-12-27T17:34:34+00:00",
  "roles": [
   {
    "title": "Privacy and Civil Liberties Software Engineer Intern",
@@ -1850,6 +1850,14 @@
    "evidence": "Candidates working towards Bachelors, MS or Ph.D."
   },
   {
+   "title": "C++ Developer Intern",
+   "company": "ManTech",
+   "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "Current full-time student pursuing a BS/MS in Information Technology, Computer Science, Cybersecurity or a related field with a projected expected graduation date no earlier than December 2027"
+  },
+  {
    "title": "Product Management Intern",
    "company": "Total Quality Logistics",
    "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765",
@@ -2898,6 +2906,14 @@
    "evidence": "Currently pursuing a BS, MS or PhD in Electrical Engineering, Computer Engineering, Computer Science or a related field"
   },
   {
+   "title": "Research Intern",
+   "company": "HCompany",
+   "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true",
+   "term": "Winter 2027",
+   "reason": "Requires a class year or degree you will not have for Winter 2027 (you would be a freshman).",
+   "evidence": "Later-stage PhD student or recent graduate in computer science or a related field"
+  },
+  {
    "title": "Research Intern - PhD, Reinforcement Learning Team",
    "company": "HCompany",
    "url": "https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f/application?embed=true",
@@ -3120,6 +3136,30 @@
    "term": "Spring 2027",
    "reason": "Requires a class year or degree you will not have for Spring 2027 (you would be a freshman).",
    "evidence": "Rising Junior."
+  },
+  {
+   "title": "Data Science Intern - Water Resources",
+   "company": "Central Arizona Project",
+   "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "Are you currently a junior level or higher student (or recent grad) enrolled in a declared major closely related to this internship?"
+  },
+  {
+   "title": "Information Technology Intern - GIS",
+   "company": "City of Mountain View",
+   "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "Currently enrolled as a junior- or senior-level undergraduate student pursuing a degree in geographic information systems, geography, civil engineering, urban planning, computer science, or another technical discipline."
+  },
+  {
+   "title": "Application Development Intern - Grid Scale Renewables GIS",
+   "company": "ENGIE",
+   "url": "https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors",
+   "term": "Spring 2027",
+   "reason": "Requires a class year or degree you will not have for Spring 2027 (you would be a freshman).",
+   "evidence": "Must be a junior or senior pursuing an undergraduate degree in computer science, engineering or related field"
   },
   {
    "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
