@@ -1,6 +1,122 @@
 {
- "generated_at": "2026-12-27T17:34:34+00:00",
+ "generated_at": "2026-12-28T21:41:43+00:00",
  "roles": [
+  {
+   "title": "Software Engineer Intern",
+   "company": "Waymo",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "SF"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-11-06",
+   "date_first_seen": "2026-11-06",
+   "summary": "",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "No description could be fetched, so class year is unknown.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 9,
+   "fit_reasons": [
+    "Summer 2027 term"
+   ],
+   "description_fetched": false,
+   "company_url": "https://simplify.jobs/c/Waymo",
+   "last_checked": "2026-12-28T21:41:14+00:00",
+   "closed": true,
+   "id": "de8dc9518f3d57fe",
+   "dedupe_key": "02651d89dc55fa0a2bfc",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
+   "company": "Waymo",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+   "source": "greenhouse:waymo",
+   "locations": [
+    "San Francisco, California, USA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$60 - $60",
+   "deadline": "",
+   "date_posted": "2026-11-06",
+   "date_first_seen": "2026-11-06",
+   "summary": "Note: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the\u2026",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Currently pursuing Bachelor's or Master's degree in Computer Science, Software Engineering or a related technical field",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 35,
+   "fit_reasons": [
+    "Matches your interests: robotics, hardware",
+    "Uses your skills: python, sql",
+    "Summer 2027 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://waymo.com",
+   "last_checked": "2026-12-28T21:41:14+00:00",
+   "closed": true,
+   "id": "18444dda0eb5ad00",
+   "dedupe_key": "947f1e2ccc10db200727",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "2027 - AI and People Transformation Intern, NYC",
+   "company": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+   "source": "greenhouse:mongodb",
+   "locations": [
+    "New York City"
+   ],
+   "term": "Fall 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$52,500 - $68,640",
+   "deadline": "",
+   "date_posted": "2026-12-08",
+   "date_first_seen": "2026-12-08",
+   "summary": "We're seeking AI & People Transformation Interns to help reimagine how our People teams work. You'll examine how process design, data, and emerging AI tools can help simplify and improve everyday experiences for employees, managers,\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "sophomore",
+   "badges": [],
+   "fit": 18,
+   "fit_reasons": [
+    "Matches your interests: automation",
+    "Preferred location: New York",
+    "Fall 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://mongodb.com",
+   "last_checked": "2026-12-28T21:41:14+00:00",
+   "closed": true,
+   "id": "1cc3e7380abf927d",
+   "dedupe_key": "97e3cebb87bb208fffd3",
+   "closed_reason": "employer page returned HTTP 404"
+  },
   {
    "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
    "company": "TikTok",
