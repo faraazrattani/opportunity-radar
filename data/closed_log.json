@@ -1,6 +1,122 @@
 {
- "generated_at": "2026-12-28T21:41:43+00:00",
+ "generated_at": "2026-12-29T18:58:08+00:00",
  "roles": [
+  {
+   "title": "Embedded Software Engineer Intern",
+   "company": "Scout AI",
+   "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "robotics",
+   "tabs": [
+    "robotics",
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-12-08",
+   "date_first_seen": "2026-12-08",
+   "summary": "You'll work next to experienced engineers across hardware, robotics, and AI to help ensure sensor data is accurate, stable, and production-ready. Early on you'll take well-scoped pieces of real systems, work with senior engineers who\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [
+    "US citizenship",
+    "ITAR / export control"
+   ],
+   "fit": 39,
+   "fit_reasons": [
+    "Matches your interests: robotics, embedded, firmware, hardware",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Scout-AI",
+   "last_checked": "2026-12-29T18:57:41+00:00",
+   "closed": true,
+   "id": "985e36eb4d081ab5",
+   "dedupe_key": "c98cd8cb7de6c958e45a",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+   "company": "Amazon",
+   "url": "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "NYC"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-12-18",
+   "date_first_seen": "2026-12-18",
+   "summary": "",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "No description could be fetched, so class year is unknown.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 9,
+   "fit_reasons": [
+    "Summer 2027 term"
+   ],
+   "description_fetched": false,
+   "company_url": "https://simplify.jobs/c/Amazon",
+   "last_checked": "2026-12-29T18:57:41+00:00",
+   "closed": true,
+   "id": "9c07ef173ee60c34",
+   "dedupe_key": "7bd04b310c7aef585a76",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Student Intern - Data Scientist/Engineering",
+   "company": "Entergy",
+   "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "New Orleans, LA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-12-21",
+   "date_first_seen": "2026-12-21",
+   "summary": "Summer 2027, Student Intern (Data Scientist/Engineering) Job Details | Entergy",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 9,
+   "fit_reasons": [
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Entergy",
+   "last_checked": "2026-12-29T18:57:41+00:00",
+   "closed": true,
+   "id": "aa4d49e9bed7c3f4",
+   "dedupe_key": "fc21726654962b305cc4",
+   "closed_reason": "page says \"posting has expired\""
+  },
   {
    "title": "Software Engineer Intern",
    "company": "Waymo",

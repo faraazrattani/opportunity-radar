@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:41:43+00:00",
+ "generated_at": "2026-12-29T18:58:08+00:00",
  "companies": [
   {
    "name": "CircuitHub",
@@ -3042,7 +3042,7 @@
     "AI"
    ],
    "source": "yc",
-   "why_fit": "",
+   "why_fit": "Hiring now",
    "date_first_seen": "2026-12-22",
    "id": "178b5d82f8fd28a1"
   },
@@ -5723,6 +5723,34 @@
    "id": "5e0533db5da76b41"
   },
   {
+   "name": "Hexera",
+   "kind": "startup",
+   "website": "https://hexera.ai",
+   "city": "San Francisco, CA",
+   "what": "Automating your simulation preprocessing workflow",
+   "team_size": 4,
+   "stage": "Early",
+   "careers_url": "",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
+   "open_role_ids": [],
+   "aum": "",
+   "strategy_confirmed": false,
+   "tags": [
+    "YC Winter 2027",
+    "Hard Tech",
+    "Workflow Automation",
+    "Aerospace",
+    "AI",
+    "Automotive"
+   ],
+   "source": "yc",
+   "why_fit": "",
+   "date_first_seen": "2026-12-29",
+   "id": "227a1f91201aaa72"
+  },
+  {
    "name": "antimattr",
    "kind": "startup",
    "website": "https://www.antimattr.one/project-mnemosyne",
@@ -6844,6 +6872,31 @@
    "why_fit": "",
    "date_first_seen": "2026-12-22",
    "id": "bc83fd25de8f395d"
+  },
+  {
+   "name": "Primary",
+   "kind": "startup",
+   "website": "https://primarymade.com",
+   "city": "San Francisco, CA",
+   "what": "Manufacturing superintelligence.",
+   "team_size": 2,
+   "stage": "Early",
+   "careers_url": "",
+   "contact_email": "",
+   "route": "intro",
+   "route_reason": "No posting and no published address. Use their contact form, or ask someone you know for an introduction.",
+   "open_role_ids": [],
+   "aum": "",
+   "strategy_confirmed": false,
+   "tags": [
+    "YC Summer 2025",
+    "Manufacturing",
+    "AI"
+   ],
+   "source": "yc",
+   "why_fit": "",
+   "date_first_seen": "2026-12-29",
+   "id": "180e56b09877a9fc"
   },
   {
    "name": "Nox Metals",
