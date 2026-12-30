@@ -1,6 +1,208 @@
 {
- "generated_at": "2026-12-29T18:58:08+00:00",
+ "generated_at": "2026-12-30T23:34:20+00:00",
  "roles": [
+  {
+   "title": "Computer Vision Intern - Machine Learning",
+   "company": "Allen Control Systems",
+   "url": "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037/application?embed=true",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Austin, TX"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-09-08",
+   "date_first_seen": "2026-09-08",
+   "summary": "Real ownership: no red tape. You'll work directly with the engineers building Bullfrog, from day one.",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 47,
+   "fit_reasons": [
+    "Matches your interests: robotics, embedded, controls, hardware, machine learning",
+    "Uses your skills: python, pytorch",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Allen-Control-Systems",
+   "last_checked": "2026-12-30T23:33:54+00:00",
+   "closed": true,
+   "id": "314047e077f84bc2",
+   "dedupe_key": "3322b062f77dc9b6923c",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Information Technology Data Intern",
+   "company": "Barnes & Thornburg",
+   "url": "https://jobs.ashbyhq.com/barnes/1881dbc0-846e-4805-968f-4e27d663f7b0/application?embed=true",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Indianapolis, IN"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-09-09",
+   "date_first_seen": "2026-09-09",
+   "summary": "Be enrolled in a 2-4 year undergraduate degree program at the time of the internship",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Be enrolled in a 2-4 year undergraduate degree program at the time of the internship",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 21,
+   "fit_reasons": [
+    "Uses your skills: excel",
+    "Summer 2027 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Barnes-And-Thornburg",
+   "last_checked": "2026-12-30T23:33:54+00:00",
+   "closed": true,
+   "id": "0a7836ffef9c7ed4",
+   "dedupe_key": "4cd8b9400b4fa74cf958",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Software Engineering Operating Systems Intern",
+   "company": "Apex",
+   "url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "LA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-11-25",
+   "date_first_seen": "2026-11-25",
+   "summary": "As a Flight Software Engineering Intern at Apex, you will contribute to the design, development, and testing of software that drives the autonomous operation of Apex's satellite buses. You will gain hands-on experience building\u2026",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Currently pursuing a Bachelor's or graduate degree in Computer Science, Electrical Engineering, Computer Engineering, or a related field",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "rising sophomore",
+   "badges": [
+    "US citizenship",
+    "ITAR / export control"
+   ],
+   "fit": 37,
+   "fit_reasons": [
+    "Matches your interests: embedded, CAD, hardware",
+    "Uses your skills: python",
+    "Summer 2027 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Apex",
+   "last_checked": "2026-12-30T23:33:54+00:00",
+   "closed": true,
+   "id": "bc625504382845cf",
+   "dedupe_key": "53163bd71069f4118b2a",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Software Engineer Co-op - Hardware Test",
+   "company": "Shield AI",
+   "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "term": "Summer 2027",
+   "category": "robotics",
+   "tabs": [
+    "robotics",
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-12-15",
+   "date_first_seen": "2026-12-15",
+   "summary": "As a software engineering intern, you will own a scoped project with a real deliverable while working alongside engineers and technicians across disciplines. You will design, work hands-on with hardware, participate in engineering\u2026",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Currently pursuing a bachelor's or master's degree in computer science, computer engineering, electrical engineering, or a related field.",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 51,
+   "fit_reasons": [
+    "Matches your interests: robotics, embedded, hardware, automation",
+    "Uses your skills: python, sql",
+    "Summer 2027 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Shield-AI",
+   "last_checked": "2026-12-30T23:33:54+00:00",
+   "closed": true,
+   "id": "f9e6f68b0a91000c",
+   "dedupe_key": "41eb2b80a5051bfd0838",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "System Engineer Intern",
+   "company": "Amtrak",
+   "url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Wilmington, DE"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$18.00 per hour",
+   "deadline": "",
+   "date_posted": "2026-12-16",
+   "date_first_seen": "2026-12-16",
+   "summary": "This system engineer - intern position will be responsible for application development work for ACMS (asset condition monitoring system) which involves IOT (wayside scanner & onboard train data) management and advance analytics.",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Must be actively pursuing an undergraduate/graduate degree in computer science or a related field.",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 42,
+   "fit_reasons": [
+    "Matches your interests: CAD, machine learning",
+    "Uses your skills: python, java, sql, excel, pytorch",
+    "Summer 2027 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Amtrak",
+   "last_checked": "2026-12-30T23:33:54+00:00",
+   "closed": true,
+   "id": "abe42318e77ff05e",
+   "dedupe_key": "0decb7900012265d27d0",
+   "closed_reason": "page says \"position has been filled\""
+  },
   {
    "title": "Embedded Software Engineer Intern",
    "company": "Scout AI",
