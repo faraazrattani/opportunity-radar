@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:34:20+00:00",
+ "generated_at": "2026-12-31T18:49:11+00:00",
  "companies": [
   {
    "name": "CircuitHub",
@@ -1912,7 +1912,7 @@
    "kind": "startup",
    "website": "https://useprox.com",
    "city": "Hawthorne, CA",
-   "what": "Robotics deployment for critical industries.",
+   "what": "We're building US-made actuators for robots.",
    "team_size": 3,
    "stage": "Early",
    "careers_url": "",
@@ -1930,34 +1930,6 @@
    "why_fit": "",
    "date_first_seen": "2026-12-22",
    "id": "d21b55497d10acb9"
-  },
-  {
-   "name": "Wye Power",
-   "kind": "startup",
-   "website": "https://wyepower.co",
-   "city": "New York City, NY",
-   "what": "AI-Enabled Power Equipment Manufacturer",
-   "team_size": 2,
-   "stage": "Early",
-   "careers_url": "",
-   "contact_email": "team@wyepower.co",
-   "route": "email",
-   "route_reason": "No posting right now, but they publish this address on their own site.",
-   "open_role_ids": [],
-   "aum": "",
-   "strategy_confirmed": false,
-   "tags": [
-    "YC Summer 2025",
-    "Hardware",
-    "Robotics",
-    "Supply Chain",
-    "Infrastructure",
-    "AI"
-   ],
-   "source": "yc",
-   "why_fit": "",
-   "date_first_seen": "2026-12-22",
-   "id": "e622711f76876c50"
   },
   {
    "name": "Topological",
@@ -6798,7 +6770,7 @@
    "kind": "startup",
    "website": "https://chrt.com",
    "city": "San Clemente, CA",
-   "what": "chrt is a logistics platform for time-critical shipping",
+   "what": "a platform for time-critical logistics operated by AI agents",
    "team_size": 5,
    "stage": "Early",
    "careers_url": "",

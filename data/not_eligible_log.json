@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:34:20+00:00",
+ "generated_at": "2026-12-31T18:49:11+00:00",
  "roles": [
   {
    "title": "Privacy and Civil Liberties Software Engineer Intern",
@@ -1794,14 +1794,6 @@
    "evidence": "Product Management MBA Intern"
   },
   {
-   "title": "Firmware Engineer Intern",
-   "company": "Advanced Energy",
-   "url": "https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1453648400/?ats=successfactors",
-   "term": "Spring 2027",
-   "reason": "Requires a class year or degree you will not have for Spring 2027 (you would be a freshman).",
-   "evidence": "Candidates working towards Bachelors, MS or Ph.D."
-  },
-  {
    "title": "C++ Developer Intern",
    "company": "ManTech",
    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
@@ -1848,14 +1840,6 @@
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "Currently pursuing a PhD in Computer Science, Electrical Engineering, Mathematics, Statistics or a related discipline"
-  },
-  {
-   "title": "Engineering Intern",
-   "company": "ICONIQ Capital",
-   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060",
-   "term": "Summer 2027",
-   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
-   "evidence": "We welcome rising seniors graduating in Spring 2028 to apply for this internship."
   },
   {
    "title": "Data & Analytics Intern",
@@ -2096,6 +2080,14 @@
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "A rising junior (graduating 2029) or senior (graduating 2028) in a U.S."
+  },
+  {
+   "title": "Firmware Engineer Intern",
+   "company": "Advanced Energy",
+   "url": "https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors",
+   "term": "Spring 2027",
+   "reason": "Requires a class year or degree you will not have for Spring 2027 (you would be a freshman).",
+   "evidence": "Candidates working towards Bachelors, MS or Ph.D."
   },
   {
    "title": "Quantitative Research Intern",
@@ -2882,14 +2874,6 @@
    "evidence": "Currently pursuing a PhD in Computer Science, Machine Learning, Artificial Intelligence, Statistics, or a related field."
   },
   {
-   "title": "3D Tech Intern",
-   "company": "Siemens",
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
-   "term": "Summer 2027",
-   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
-   "evidence": "Currently enrolled as a university student (undergraduate or graduate) in their Junior year."
-  },
-  {
    "title": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
    "company": "Siemens",
    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896",
@@ -3162,6 +3146,22 @@
    "evidence": "\u2026cal engineering, or a related field Must be available for 11-14 weeks during Summer 2027 (May-September) Expected graduation date of November 2027 or later 1+ years of experience with programming languages such as C, C++, Java, Python, etc."
   },
   {
+   "title": "IT Data Intern - Summer 2027",
+   "company": "Dalio Family Office",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "Currently a college junior or rising senior pursuing a bachelor's degree in a related field."
+  },
+  {
+   "title": "Engineering Data Analytics Intern",
+   "company": "State of Iowa",
+   "url": "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "\u2026struction, environmental, materials, mechanics, structural, or transportation engineering, or in an engineering management curriculum at an accredited four year college or university with eligibility for junior status upon return to school."
+  },
+  {
    "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
    "company": "Waymo",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
@@ -3204,7 +3204,7 @@
   {
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "company": "Waymo",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "Currently enrolled in a graduate program (Master's or PhD) in Computer Science or a related technical field"
@@ -3212,7 +3212,7 @@
   {
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "company": "Waymo",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "Currently enrolled in a graduate program (Master's or PhD) in Computer Science or a related technical field"
@@ -3450,6 +3450,14 @@
    "evidence": "applicants must be actively enrolled in a PhD program"
   },
   {
+   "title": "2027 Summer Intern, Embedded Software Engineer",
+   "company": "Nuro",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "Pursuing a B.S, M.S, or PhD in Computer Engineering, Computer Science, Electrical Engineering, or a closely related technical field, with an anticipated graduation date of December 2027 or Spring 2028."
+  },
+  {
    "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
    "company": "Nuro",
    "url": "https://nuro.ai/careersitem?gh_jid=8470431",
@@ -3636,14 +3644,6 @@
   {
    "title": "Software Engineer Intern",
    "company": "Asana",
-   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-   "term": "Summer 2027",
-   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
-   "evidence": "Your anticipated graduation date is between December 2027 and July 2028"
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "Asana",
    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
@@ -3653,6 +3653,14 @@
    "title": "Software Engineer Intern",
    "company": "Asana",
    "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "Your anticipated graduation date is between December 2027 and July 2028"
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Asana",
+   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "Your anticipated graduation date is between December 2027 and July 2028"
@@ -3668,7 +3676,7 @@
   {
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
    "company": "Lyft",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "We're looking for Masters or PhD students who are passionate about solving mathematical problems with data and are excited about working in a fast-paced, innovative and collegial environment."
@@ -3676,7 +3684,7 @@
   {
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
    "company": "Lyft",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "We're looking for Masters or PhD students who are passionate about solving mathematical problems with data and are excited about working in a fast-paced, innovative and collegial environment."
