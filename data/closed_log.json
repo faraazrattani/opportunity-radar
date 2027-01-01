@@ -1,6 +1,281 @@
 {
- "generated_at": "2026-12-31T18:49:11+00:00",
+ "generated_at": "2027-01-01T19:04:11+00:00",
  "roles": [
+  {
+   "title": "Mission Software Engineering Intern",
+   "company": "REGENT",
+   "url": "https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa/application?embed=true",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "North Kingstown, RI"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-11-10",
+   "date_first_seen": "2026-11-10",
+   "summary": "You'll sit within Mission Software Engineering, a team working across navigation and route software, perception and autonomy interfaces, vehicle deployment tooling, and the test and ground systems that support all of it. This team\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 23,
+   "fit_reasons": [
+    "Matches your interests: robotics, hardware",
+    "Uses your skills: python",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/REGENT",
+   "last_checked": "2027-01-01T19:03:42+00:00",
+   "closed": true,
+   "id": "a4cb52459b1955dd",
+   "dedupe_key": "ac0fda410ddf53cf8703",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Data AI Engineer Intern",
+   "company": "EP Wealth Advisors",
+   "url": "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Austin, TX",
+    "Torrance, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$25/hour",
+   "deadline": "December 31, 2026",
+   "date_posted": "2026-11-20",
+   "date_first_seen": "2026-11-20",
+   "summary": "EP Wealth Advisors (EPWA) is a wealth management advisory firm with over $49.1 billion as of June 30, 2026, serving predominately high net worth individuals. EPWA fosters an inclusive environment that offers opportunities for our\u2026",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 22,
+   "fit_reasons": [
+    "Matches your interests: automation",
+    "Uses your skills: python, sql, excel",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/EP-Wealth-Advisors",
+   "last_checked": "2027-01-01T19:03:42+00:00",
+   "closed": true,
+   "id": "2151c7cd08d3edf9",
+   "dedupe_key": "4bf81f35292073c03884",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Technology Operations Graduate Student Associate Intern",
+   "company": "Sphere Entertainment Co.",
+   "url": "https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Burbank, CA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$28.50 - $28.50",
+   "deadline": "",
+   "date_posted": "2026-12-10",
+   "date_first_seen": "2026-12-10",
+   "summary": "Technology Operations - Summer 2027 Graduate Student Associate | Sphere Entertainment Co. Careers",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 17,
+   "fit_reasons": [
+    "Matches your interests: automation",
+    "Uses your skills: python",
+    "Summer 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Sphere-Entertainment-Co",
+   "last_checked": "2027-01-01T19:03:42+00:00",
+   "closed": true,
+   "id": "2d64724d3fc64fc4",
+   "dedupe_key": "992f43d005d5b018c5c5",
+   "closed_reason": "employer page returned HTTP 404"
+  },
+  {
+   "title": "Software Engineer Apprentice",
+   "company": "Yunex Traffic",
+   "url": "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "England, UK"
+   ],
+   "term": "Fall 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "December 20",
+   "date_posted": "2026-12-21",
+   "date_first_seen": "2026-12-21",
+   "summary": "We're looking for the next generation of Emerging Talent to bring fresh ideas, challenge thinking and help shape the future of mobility.",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "sophomore",
+   "badges": [],
+   "fit": 23,
+   "fit_reasons": [
+    "Matches your interests: embedded, CAD",
+    "Uses your skills: java, excel",
+    "Fall 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Yunex-Traffic",
+   "last_checked": "2027-01-01T19:03:42+00:00",
+   "closed": true,
+   "id": "b5f46982685f18b7",
+   "dedupe_key": "b401e0682b1c221d6858",
+   "closed_reason": "page says \"position has been filled\""
+  },
+  {
+   "title": "Data Analytics Engineer Apprentice",
+   "company": "Yunex Traffic",
+   "url": "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Data-Analytics-Engineer-BH23-6BU/1376915157/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Dorset, UK"
+   ],
+   "term": "Fall 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "December 20",
+   "date_posted": "2026-12-21",
+   "date_first_seen": "2026-12-21",
+   "summary": "We're looking for the next generation of Emerging Talent to bring fresh ideas, challenge thinking and help shape the future of mobility.",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "sophomore",
+   "badges": [],
+   "fit": 30,
+   "fit_reasons": [
+    "Matches your interests: controls, CAD, automation",
+    "Uses your skills: python, sql, excel",
+    "Fall 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Yunex-Traffic",
+   "last_checked": "2027-01-01T19:03:42+00:00",
+   "closed": true,
+   "id": "95b7e484c240cf83",
+   "dedupe_key": "bfb76e0ef284d369ffe7",
+   "closed_reason": "page says \"position has been filled\""
+  },
+  {
+   "title": "IT Data Analytics Intern",
+   "company": "HF Sinclair",
+   "url": "https://careers.hfsinclair.com/job/Dallas-IT-Data-Analytics-Intern-TX-75219/1430072400/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Dallas, TX"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "",
+   "deadline": "",
+   "date_posted": "2026-09-15",
+   "date_first_seen": "2026-09-15",
+   "summary": "HF Sinclair in Dallas, TX is looking for a Summer 2027 IT Data Analytics Intern, collaborating with cross-functional teams and vendors to drive innovation in data-driven decision making. You will gain hands-on experience in analytics,\u2026",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Currently enrolled in an Undergraduate or Master's Program for Computer Science or a related discipline is required.",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "rising sophomore",
+   "badges": [],
+   "fit": 36,
+   "fit_reasons": [
+    "Matches your interests: automation, machine learning",
+    "Uses your skills: python, sql, excel",
+    "Summer 2027 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/HF-Sinclair",
+   "last_checked": "2027-01-01T19:03:42+00:00",
+   "closed": true,
+   "id": "0dbdba1292871047",
+   "dedupe_key": "c026a21f3069c299f4a6",
+   "closed_reason": "page says \"position has been filled\""
+  },
+  {
+   "title": "Human Health and Performance Systems Co-op",
+   "company": "MIT Lincoln Laboratory",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "term": "Winter 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$25 - $32 per hour",
+   "deadline": "",
+   "date_posted": "2026-12-26",
+   "date_first_seen": "2026-12-26",
+   "summary": "Human Health and Performance Systems Co-op (January - August 2027) - Group 02-24 Job Details | MIT Lincoln Laboratory",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "freshman",
+   "badges": [],
+   "fit": 33,
+   "fit_reasons": [
+    "Matches your interests: robotics, embedded, hardware, machine learning",
+    "Uses your skills: python, pytorch",
+    "Winter 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+   "last_checked": "2027-01-01T19:03:42+00:00",
+   "closed": true,
+   "id": "a684200da25b64a4",
+   "dedupe_key": "b92a6b1e8f0056dcadd7",
+   "closed_reason": "page says \"position has been filled\""
+  },
   {
    "title": "Computer Vision Intern - Machine Learning",
    "company": "Allen Control Systems",
