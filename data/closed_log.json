@@ -1,6 +1,131 @@
 {
- "generated_at": "2027-01-01T19:04:11+00:00",
+ "generated_at": "2027-01-02T17:35:20+00:00",
  "roles": [
+  {
+   "title": "Biomedical Image Processing & Machine Learning Co-op",
+   "company": "MIT Lincoln Laboratory",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "term": "Winter 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$30-$43/hour",
+   "deadline": "",
+   "date_posted": "2026-12-26",
+   "date_first_seen": "2026-12-26",
+   "summary": "Biomedical Image Processing & Machine Learning Co-Op, (Jan - Aug 2027) - Group 02-24 Job Details | MIT Lincoln Laboratory",
+   "eligibility": "check_first",
+   "eligibility_text": "Check first",
+   "eligibility_evidence": "",
+   "eligibility_reason": "Nothing rules you out, but the posting never states a class year.",
+   "standing": "freshman",
+   "badges": [
+    "US citizenship",
+    "Security clearance"
+   ],
+   "fit": 25,
+   "fit_reasons": [
+    "Matches your interests: hardware, machine learning",
+    "Uses your skills: python, pytorch",
+    "Winter 2027 term"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+   "last_checked": "2027-01-02T17:34:43+00:00",
+   "closed": true,
+   "id": "1f876eb7dc660e9e",
+   "dedupe_key": "c4b0a9852502bfd18f20",
+   "closed_reason": "page says \"position has been filled\""
+  },
+  {
+   "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
+   "company": "MIT Lincoln Laboratory",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "term": "Summer 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$25.00/hour",
+   "deadline": "",
+   "date_posted": "2026-12-26",
+   "date_first_seen": "2026-12-26",
+   "summary": "Hourly pay rates below are effective January 2026 - December 2026 and will be reviewed again for Summer 2027. Rates are based on the highest academic year or degree completed before the internship start date.",
+   "eligibility": "freshman_program",
+   "eligibility_text": "Freshman program",
+   "eligibility_evidence": "Freshman year completed:",
+   "eligibility_reason": "Posting explicitly targets first-year or underclass students.",
+   "standing": "rising sophomore",
+   "badges": [
+    "US citizenship",
+    "Security clearance"
+   ],
+   "fit": 41,
+   "fit_reasons": [
+    "Matches your interests: CAD, machine learning",
+    "Uses your skills: python",
+    "Summer 2027 term",
+    "Built for first-year students"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+   "last_checked": "2027-01-02T17:34:43+00:00",
+   "closed": true,
+   "id": "ebb90e35d0d327e4",
+   "dedupe_key": "505e686827ed3e54fffa",
+   "closed_reason": "page says \"position has been filled\""
+  },
+  {
+   "title": "Software Engineering Co-op",
+   "company": "Teradyne",
+   "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
+   "source": "github_feeds:SimplifyJobs",
+   "locations": [
+    "North Reading, MA"
+   ],
+   "term": "Spring 2027",
+   "category": "software",
+   "tabs": [
+    "software"
+   ],
+   "remote": false,
+   "pay": "$25.50-$47.00",
+   "deadline": "",
+   "date_posted": "2026-12-29",
+   "date_first_seen": "2026-12-29",
+   "summary": "Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) Job Details | Teradyne",
+   "eligibility": "open",
+   "eligibility_text": "Open to you",
+   "eligibility_evidence": "Currently attending a college or university pursuing a bachelor's degree in computer science, Computer Engineering, or a related field",
+   "eligibility_reason": "Open to any enrolled undergraduate; no class year is required.",
+   "standing": "freshman",
+   "badges": [],
+   "fit": 31,
+   "fit_reasons": [
+    "Matches your interests: CAD, automation",
+    "Uses your skills: python, excel",
+    "Spring 2027 term",
+    "Posting allows your class year"
+   ],
+   "description_fetched": true,
+   "company_url": "https://simplify.jobs/c/Teradyne",
+   "last_checked": "2027-01-02T17:34:43+00:00",
+   "closed": true,
+   "id": "846e64b9e4d9c821",
+   "dedupe_key": "09ad008bb20e3980849e",
+   "closed_reason": "page says \"position has been filled\""
+  },
   {
    "title": "Mission Software Engineering Intern",
    "company": "REGENT",

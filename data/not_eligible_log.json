@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:04:11+00:00",
+ "generated_at": "2027-01-02T17:35:20+00:00",
  "roles": [
   {
    "title": "Privacy and Civil Liberties Software Engineer Intern",
@@ -618,14 +618,6 @@
    "evidence": "Currently pursuing a PhD degree in Computer Science, Computer Engineering, or other related fields"
   },
   {
-   "title": "Research Intern - AI-Native Databases",
-   "company": "ByteDance",
-   "url": "https://jobs.bytedance.com/en/position/7678451067500529925/detail",
-   "term": "Summer 2027",
-   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
-   "evidence": "Currently pursuing a PhD degree in Computer Science, Computer Engineering, or other related fields"
-  },
-  {
    "title": "Software Engineer Intern - Command & Control",
    "company": "Hermeus",
    "url": "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796/apply",
@@ -1082,6 +1074,14 @@
    "evidence": "Currently pursuing a Master's in Business or a related discipline."
   },
   {
+   "title": "Software Engineer Intern",
+   "company": "Netflix",
+   "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "\"- You're a current, enrolled student pursuing a Bachelor's or Master's degree in a technical field such as Computer Science, Engineering, Math, or Statistics, with an expected graduation date between December 2027 and Spring/Summer 2028."
+  },
+  {
    "title": "Frontend Engineer Intern - Member of Technical Staff",
    "company": "Armadin",
    "url": "https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b/application?embed=true",
@@ -1405,6 +1405,14 @@
    "title": "Software Engineer Intern",
    "company": "Roku",
    "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "You are a penultimate-year student, or a final-year student planning to go on to a one-year master's course."
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Roku",
+   "url": "https://www.weareroku.com/jobs/8345967?gh_jid=8345967",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "You are a penultimate-year student, or a final-year student planning to go on to a one-year master's course."
@@ -2874,14 +2882,6 @@
    "evidence": "A current enrollment in a PhD or Master's program specializing in machine learning, data science, artificial intelligence, computer science, statistics, or a related field"
   },
   {
-   "title": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
-   "company": "MIT Lincoln Laboratory",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
-   "term": "Summer 2027",
-   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
-   "evidence": "Summer Research Program Graduate Intern 2027, Integrated Missile Defense Technology (Group 03-36) Job Details | MIT Lincoln Laboratory"
-  },
-  {
    "title": "Software Engineer Intern",
    "company": "Teleflex",
    "url": "https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors",
@@ -2952,6 +2952,22 @@
    "term": "Spring 2027",
    "reason": "Requires a class year or degree you will not have for Spring 2027 (you would be a freshman).",
    "evidence": "Rising Junior."
+  },
+  {
+   "title": "Data Science Intern - Water Resources",
+   "company": "Central Arizona Project",
+   "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "Are you currently a junior level or higher student (or recent grad) enrolled in a declared major closely related to this internship?"
+  },
+  {
+   "title": "Information Technology Intern - GIS",
+   "company": "City of Mountain View",
+   "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "Currently enrolled as a junior- or senior-level undergraduate student pursuing a degree in geographic information systems, geography, civil engineering, urban planning, computer science, or another technical discipline."
   },
   {
    "title": "Application Development Intern - Grid Scale Renewables GIS",
@@ -3058,6 +3074,14 @@
    "evidence": "Currently a college junior or rising senior pursuing a bachelor's degree in a related field."
   },
   {
+   "title": "Engineering Data Analytics Intern",
+   "company": "State of Iowa",
+   "url": "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0",
+   "term": "Summer 2027",
+   "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
+   "evidence": "\u2026struction, environmental, materials, mechanics, structural, or transportation engineering, or in an engineering management curriculum at an accredited four year college or university with eligibility for junior status upon return to school."
+  },
+  {
    "title": "Cloud Hardware Development Engineer Intern",
    "company": "Amazon",
    "url": "https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
@@ -3132,7 +3156,7 @@
   {
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "company": "Waymo",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "Currently enrolled in a graduate program (Master's or PhD) in Computer Science or a related technical field"
@@ -3140,7 +3164,7 @@
   {
    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
    "company": "Waymo",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
    "term": "Summer 2027",
    "reason": "Requires a class year or degree you will not have for Summer 2027 (you would be a rising sophomore).",
    "evidence": "Currently enrolled in a graduate program (Master's or PhD) in Computer Science or a related technical field"
